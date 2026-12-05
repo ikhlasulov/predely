@@ -6,6 +6,11 @@ from __future__ import annotations
 import os
 from pathlib import Path
 
+# Публичный адрес сайта. Используется экспортом машиночитаемых версий
+# (_build/ai_export.py): канонические URL, sitemap.xml, robots.txt,
+# llms.txt и абсолютные ссылки в Markdown-зеркалах.
+SITE_URL = "https://ikhlasulov.github.io/predely/"
+
 SITE_TITLE = "Пределы обоснования"
 SITE_SUBTITLE = "Энциклопедия по книге Ихласа Викулова"
 SITE_DESCRIPTION = (

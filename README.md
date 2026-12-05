@@ -25,11 +25,39 @@
 ## Что в репозитории
 
 - `index.html`, `contents.html`, `search.html` — главная, содержание и поиск;
-- `articles/` — 76 статей по разделам книги;
-- `terms/` — словарные статьи;
+- `articles/` — 76 статей по разделам книги (+ Markdown-зеркала `.md`);
+- `terms/` — словарные статьи (+ Markdown-зеркала `.md`);
 - `assets/` — CSS, JavaScript, KaTeX, шрифты, поисковый индекс;
 - `predely-obosnovaniya.pdf` — готовая книга в PDF;
-- `_build/` — генератор сайта на Python.
+- `_build/` — генератор сайта на Python;
+- `llms.txt`, `llms-full.txt`, `ai/` — слой для ИИ-агентов (см. ниже);
+- `robots.txt`, `sitemap.xml` — доступ для поисковых систем и ИИ-краулеров.
+
+## Доступ для ИИ-агентов и веб-поиска
+
+Сайт открыт для ИИ (ChatGPT, Claude, Perplexity, Gemini и другие) и не требует
+скраппинга HTML:
+
+- **`llms.txt`** — карта сайта по конвенции [llmstxt.org](https://llmstxt.org):
+  обзор проекта, полный перечень разделов и терминов, правила адресации;
+- **`llms-full.txt`** — полный текст книги одним файлом (~1 МБ);
+- **Markdown-зеркала** — любая страница доступна в Markdown: замените
+  `.html` на `.md` в адресе (например `articles/07-pervaya-teorema-o-nepolnote.md`);
+- **`ai/index.json`** — структурная карта сайта с метаданными всех страниц;
+- **`ai/theses.json`** — все тезисы книги с постоянными якорями вида `#p3-s2`
+  (абзац 3, тезис 2); также `graph.json` (граф ссылок), `bibliography.json`,
+  `quotes.json`, `objections.json`, `systems.json`, `glossary.json`;
+- **SEO**: каждая страница снабжена canonical, Open Graph, Twitter Card и
+  JSON-LD (Article/Book/WebSite); `robots.txt` явно разрешает ИИ-краулеры.
+
+Слой генерируется модулем `_build/ai_export.py` — он запускается
+автоматически в конце основной сборки, либо отдельно:
+
+```bash
+python3 -m _build.ai_export
+```
+
+Подробности для агентных ИИ, работающих с кодом, — в [`AGENTS.md`](AGENTS.md).
 
 ## Сборка
 

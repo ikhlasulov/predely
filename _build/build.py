@@ -794,6 +794,14 @@ def main() -> int:
         report_md.append("- все распознаны")
     (BUILD / "BUILD-REPORT.md").write_text("\n".join(report_md) + "\n", encoding="utf-8")
 
+    # Машиночитаемые версии, llms.txt, sitemap.xml, robots.txt и SEO-теги.
+    # Работает с собранным HTML, сбой не должен ломать основную сборку.
+    try:
+        from . import ai_export
+        ai_export.run()
+    except Exception as exc:  # pragma: no cover
+        print(f"Предупреждение: экспорт ИИ-версий не выполнен: {exc}")
+
     print(f"Готово: {OUT}")
     print(f"Статей: {article_files}; терминов: {len(site.terms)}; записей поиска: {len(records)}")
     print(f"Битых ссылок: {link_report['broken']}; расхождений текста: {len(mismatches)}")
