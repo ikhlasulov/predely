@@ -38,7 +38,6 @@
    "objections": "https://ikhlasulov.github.io/predely/ai/objections.json",
    "systems": "https://ikhlasulov.github.io/predely/ai/systems.json",
    "glossary": "https://ikhlasulov.github.io/predely/ai/glossary.json",
-   "theorems": "https://ikhlasulov.github.io/predely/ai/theorems.json",
    "llms": "https://ikhlasulov.github.io/predely/llms.txt",
    "llms_full": "https://ikhlasulov.github.io/predely/llms-full.txt"
   }

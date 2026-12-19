@@ -1037,7 +1037,6 @@ def write_ai_json(ctx: dict, generated: str) -> None:
                 "objections": abs_url("ai/objections.json"),
                 "systems": abs_url("ai/systems.json"),
                 "glossary": abs_url("ai/glossary.json"),
-                "theorems": abs_url("ai/theorems.json"),
                 "llms": abs_url("llms.txt"),
                 "llms_full": abs_url("llms-full.txt"),
             },
