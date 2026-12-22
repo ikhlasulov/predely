@@ -945,10 +945,10 @@ def write_llms_full(ctx: dict) -> None:
     p_a = appendices.get("objections")
     if p_a:
         _appendix_block(
-            "Приложение A. Возражения и ответы",
+            "Приложение А. Карта сильнейших возражений и ответов",
             html_to_md(_prepare_main(p_a), markers=False, base=p_a["url"]))
 
-    # Приложение B — словарь терминов
+    # Приложение Б — словарь терминов
     if ctx["terms"]:
         lines_b = []
         for t in ctx["terms"]:
@@ -959,12 +959,12 @@ def write_llms_full(ctx: dict) -> None:
                 lines_b.append("")
                 lines_b.append(f"Источник: {t['source']}")
             lines_b.append("")
-        _appendix_block("Приложение B. Словарь терминов", "\n".join(lines_b))
+        _appendix_block("Приложение Б. Словарь терминов", "\n".join(lines_b))
 
     p_c = appendices.get("systems")
     if p_c:
         _appendix_block(
-            "Приложение C. Сравнительная матрица мировоззренческих систем",
+            "Приложение В. Сравнительная матрица мировоззренческих систем",
             html_to_md(_prepare_main(p_c), markers=False, base=p_c["url"]))
 
     if ctx.get("quotes"):
