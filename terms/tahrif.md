@@ -14,5 +14,5 @@
 
 ## Связанные термины
 
-[Вера](https://ikhlasulov.github.io/predely/terms/vera.html), [Таватур](https://ikhlasulov.github.io/predely/terms/tavatur.html)
+[Вера](https://ikhlasulov.github.io/predely/terms/vera.html), [Кат&#x27;и и занни](https://ikhlasulov.github.io/predely/terms/kat-i-i-zanni.html), [Таватур](https://ikhlasulov.github.io/predely/terms/tavatur.html)
 

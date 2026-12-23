@@ -111,7 +111,10 @@ def source_tokens(sec: texparse.Section) -> list[str]:
             for row in block.rows:
                 parts.extend(row)
         # Формулы намеренно пропускаются: в HTML они заменяются KaTeX.
-    return tokens(" ".join(parts))
+    text = " ".join(parts)
+    text = re.sub(r"\[\d+(?:\s*,\s*\d+)*\]", " ", text)
+    text = re.sub(r"\[\?[^\]]+\]", " ", text)
+    return tokens(text)
 
 
 def html_tokens(body_html: str) -> list[str]:

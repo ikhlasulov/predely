@@ -13,7 +13,7 @@
   <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/"><img src="https://img.shields.io/badge/License-CC%20BY--NC--ND%204.0-lightgrey.svg" alt="License: CC BY-NC-ND 4.0"/></a>
   <a href="https://www.python.org/"><img src="https://img.shields.io/badge/Python-3-3776AB?logo=python&amp;logoColor=white" alt="Python 3"/></a>
   <a href="https://pages.github.com/"><img src="https://img.shields.io/badge/GitHub%20Pages-live-222222?logo=githubpages&amp;logoColor=white" alt="GitHub Pages"/></a>
-  <a href="https://doi.org/10.5281/zenodo.24498693"><img src="https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24498693-blue" alt="DOI"/></a>
+  <a href="https://doi.org/10.5281/zenodo.25578236"><img src="https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25578236-blue" alt="DOI"/></a>
 </p>
 
 <p align="center"><strong>Сайт:</strong> <a href="https://ikhlasulov.github.io/predely/">ikhlasulov.github.io/predely</a><br>
@@ -83,7 +83,7 @@ python3 -m http.server 8000
 
 ## Цитирование
 
-Викулов, И. С. (2026). *О неполноте достаточно сложных формальных систем и пределах имманентного обоснования*. Zenodo. https://doi.org/10.5281/zenodo.24498693
+Викулов, И. С. (2026). *О неполноте достаточно сложных формальных систем и пределах имманентного обоснования*. Zenodo. https://doi.org/10.5281/zenodo.25578236
 
 ## Лицензия
 

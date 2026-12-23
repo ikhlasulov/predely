@@ -11,7 +11,7 @@
 ## Упоминания в тексте
 
 - https://ikhlasulov.github.io/predely/articles/11-teologicheskoe-soderzhanie-teorem-o-nepolnote.html#p8-s3 — «В устройстве достаточной сложности нет ничего пустого, и в нём есть необходимость превышающего.»
-- https://ikhlasulov.github.io/predely/articles/65-pervichnoe-osnovanie-i-zamykanie-kruga-obosnovaniya.html#p3-s1 — «Регресс останавливается на Боге, потому что условие теоремы, то есть достаточная сложность формальной системы, к Нему не относится.»
+- https://ikhlasulov.github.io/predely/articles/65-pervichnoe-osnovanie-i-zamykanie-kruga-obosnovaniya.html#p4-s1 — «Регресс останавливается на Боге, потому что условие теоремы, то есть достаточная сложность формальной системы, к Нему не относится.»
 
 ## Связанные термины
 

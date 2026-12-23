@@ -4,7 +4,7 @@
 
 ## Значение
 
-Источником называется указываемая линиями работы причина всего сущего. Имя присваивается профилем (раздел о триангуляции).
+Источником называется указываемая линиями работы причина всего сущего. Имя присваивается профилю (раздел о триангуляции).
 
 Источник определения: https://ikhlasulov.github.io/predely/articles/01-metod-i-terminy.html#list1-16
 
@@ -22,7 +22,7 @@
 - https://ikhlasulov.github.io/predely/articles/41-zlo-predopredelenie-i-vremya.html#p1-s1 — «Установленный триангуляцией профиль Источника вызывает классическое возражение.»
 - https://ikhlasulov.github.io/predely/articles/46-konkurenty-v-profile.html#p1-s1 — «Промежуточные метафизики проверяются по тому, что удерживают, чем платят и чем заменяют, а мерилом служит профиль Источника.»
 - https://ikhlasulov.github.io/predely/articles/53-vneshnee-otkrovenie-i-koran-kak-transtsendentnaya-kommunikatsiya.html#p5-s6 — «Обе функции принадлежат одному Источнику, и чтение знамений откровением не отменяется.»
-- https://ikhlasulov.github.io/predely/articles/55-koran-v-pozdneantichnom-kontekste-i-istoricheskiy-muhammad.html#p4-s3 — «Источник враждебен и потому независим; он лежит в пределах жизни общины.»
+- https://ikhlasulov.github.io/predely/articles/55-koran-v-pozdneantichnom-kontekste-i-istoricheskiy-muhammad.html#p4-s3 — «Источник враждебен и поэтому независим; он лежит в пределах жизни общины.»
 - https://ikhlasulov.github.io/predely/articles/61-eliminatsionnyy-analiz-mirovozzrencheskih-sistem.html#p1-s1 — «Профиль Источника, установленный триангуляцией, и требование откровения, установленное предыдущим разделом, задают фильтр мировоззренческих систем, которые претендуют на изложение отношения Творца к творению.»
 - https://ikhlasulov.github.io/predely/systems.html#p1-s1 — «Каждой системе сопоставлено положение, которым её отсекает профиль Источника.»
 

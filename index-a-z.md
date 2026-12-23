@@ -68,7 +68,7 @@
 - [Вторая теорема о неполноте](https://ikhlasulov.github.io/predely/articles/08-vtoraya-teorema-o-nepolnote.html) — Раздел 8
 - [Вычислимость и физические пределы вывода](https://ikhlasulov.github.io/predely/articles/10-vychislimost-i-fizicheskie-predely-vyvoda.html) — Раздел 10
 - [Вероятностная дисциплина тонкой настройки и сравнение объяснений](https://ikhlasulov.github.io/predely/articles/16-veroyatnostnaya-distsiplina-tonkoy-nastroyki-i-sravnenie-obyasneniy.html) — Раздел 16
-- [Вера как высший акт свободы воли](https://ikhlasulov.github.io/predely/articles/48-vera-kak-vysshiy-akt-svobody-voli.html) — Раздел 48
+- [Вера как акт свободы воли](https://ikhlasulov.github.io/predely/articles/48-vera-kak-akt-svobody-voli.html) — Раздел 48
 - [Внутренний наблюдатель и запрет перехода к мета-уровню](https://ikhlasulov.github.io/predely/articles/52-vnutrenniy-nablyudatel-i-zapret-perehoda-k-meta-urovnyu.html) — Раздел 52
 - [Внешнее откровение и Коран как трансцендентная коммуникация](https://ikhlasulov.github.io/predely/articles/53-vneshnee-otkrovenie-i-koran-kak-transtsendentnaya-kommunikatsiya.html) — Раздел 53
 ### Г

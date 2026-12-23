@@ -79,7 +79,7 @@
 ## Свобода воли
 - [Свобода воли и нейронаука](https://ikhlasulov.github.io/predely/articles/32-svoboda-voli-i-neyronauka.html) — Раздел 32
 - [Искусственный интеллект и вменение](https://ikhlasulov.github.io/predely/articles/33-iskusstvennyy-intellekt-i-vmenenie.html) — Раздел 33
-- [Вера как высший акт свободы воли](https://ikhlasulov.github.io/predely/articles/48-vera-kak-vysshiy-akt-svobody-voli.html) — Раздел 48
+- [Вера как акт свободы воли](https://ikhlasulov.github.io/predely/articles/48-vera-kak-akt-svobody-voli.html) — Раздел 48
 ## Искусственный интеллект
 - [Искусственный интеллект и вменение](https://ikhlasulov.github.io/predely/articles/33-iskusstvennyy-intellekt-i-vmenenie.html) — Раздел 33
 ## Эпистемология
@@ -120,7 +120,7 @@
 - [Карта атеистических аргументов](https://ikhlasulov.github.io/predely/articles/45-karta-ateisticheskih-argumentov.html) — Раздел 45
 - [Конкуренты в профиле](https://ikhlasulov.github.io/predely/articles/46-konkurenty-v-profile.html) — Раздел 46
 - [Проблема ада](https://ikhlasulov.github.io/predely/articles/47-problema-ada.html) — Раздел 47
-- [Вера как высший акт свободы воли](https://ikhlasulov.github.io/predely/articles/48-vera-kak-vysshiy-akt-svobody-voli.html) — Раздел 48
+- [Вера как акт свободы воли](https://ikhlasulov.github.io/predely/articles/48-vera-kak-akt-svobody-voli.html) — Раздел 48
 - [Разум, откровение и сомнение](https://ikhlasulov.github.io/predely/articles/51-razum-otkrovenie-i-somnenie.html) — Раздел 51
 - [Внешнее откровение и Коран как трансцендентная коммуникация](https://ikhlasulov.github.io/predely/articles/53-vneshnee-otkrovenie-i-koran-kak-transtsendentnaya-kommunikatsiya.html) — Раздел 53
 - [Предсказания, «умми» и критерии пророка](https://ikhlasulov.github.io/predely/articles/56-predskazaniya-ummi-i-kriterii-proroka.html) — Раздел 56
@@ -154,9 +154,9 @@
 - [Проблема ада](https://ikhlasulov.github.io/predely/articles/47-problema-ada.html) — Раздел 47
 - [Первичное основание и замыкание круга обоснования](https://ikhlasulov.github.io/predely/articles/65-pervichnoe-osnovanie-i-zamykanie-kruga-obosnovaniya.html) — Раздел 65
 - [Начало ряда и Ибн Таймия](https://ikhlasulov.github.io/predely/articles/74-nachalo-ryada-i-ibn-taymiya.html) — Раздел 74
-- [Карта сильнейших возражений и ответов](https://ikhlasulov.github.io/predely/objections.html) — Приложение A
+- [Карта основных возражений и ответов](https://ikhlasulov.github.io/predely/objections.html) — Приложение A
 ## Вера
-- [Вера как высший акт свободы воли](https://ikhlasulov.github.io/predely/articles/48-vera-kak-vysshiy-akt-svobody-voli.html) — Раздел 48
+- [Вера как акт свободы воли](https://ikhlasulov.github.io/predely/articles/48-vera-kak-akt-svobody-voli.html) — Раздел 48
 - [Структура обоснования и этика убеждения](https://ikhlasulov.github.io/predely/articles/49-struktura-obosnovaniya-i-etika-ubezhdeniya.html) — Раздел 49
 - [Разум, откровение и сомнение](https://ikhlasulov.github.io/predely/articles/51-razum-otkrovenie-i-somnenie.html) — Раздел 51
 - [Аманат и отсутствие посредника](https://ikhlasulov.github.io/predely/articles/66-amanat-i-otsutstvie-posrednika.html) — Раздел 66
@@ -212,7 +212,7 @@
 ## Итоги
 - [Итоговое положение](https://ikhlasulov.github.io/predely/articles/76-itogovoe-polozhenie.html) — Раздел 76
 ## Приложения
-- [Карта сильнейших возражений и ответов](https://ikhlasulov.github.io/predely/objections.html) — Приложение A
+- [Карта основных возражений и ответов](https://ikhlasulov.github.io/predely/objections.html) — Приложение A
 - [Словарь терминов](https://ikhlasulov.github.io/predely/glossary.html) — Приложение B
 - [Сравнительная матрица мировоззренческих систем](https://ikhlasulov.github.io/predely/systems.html) — Приложение C
 

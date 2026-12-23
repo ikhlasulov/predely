@@ -23,8 +23,8 @@ BOOK_SHORT_TITLE = "Пределы обоснования"
 BOOK_TITLE = "О неполноте достаточно сложных формальных систем и пределах имманентного обоснования"
 AUTHOR = "Викулов Ихлас Сергеевич"
 AUTHOR_LATIN = "Vikulov I. S."
-EDITION = "Четвёртое издание, исправленное"
-BOOK_DATE = "24 ноября 2026 г."
+EDITION = "Пятое издание, исправленное и дополненное"
+BOOK_DATE = "24 декабря 2026 г."
 PUBLISHER = "математика"
 LICENSE = "CC BY-NC-ND 4.0"
 LICENSE_URL = "https://creativecommons.org/licenses/by-nc-nd/4.0/deed.ru"
@@ -45,7 +45,7 @@ PDF_FILE = _source_path(
     "PREDELY_PDF_FILE", ROOT / "build" / "predely-obosnovaniya.pdf"
 )
 PDF_NAME = "predely-obosnovaniya.pdf"
-DOI_URL = "https://doi.org/10.5281/zenodo.24498693"
+DOI_URL = "https://doi.org/10.5281/zenodo.25578236"
 CITATION_TITLE = "О неполноте достаточно сложных формальных систем и пределах имманентного обоснования"
 CITATION_APA = (
     "Викулов, И. С. (2026). О неполноте достаточно сложных формальных систем "
@@ -54,7 +54,7 @@ CITATION_APA = (
 IMPRINT = (
     "Vikulov I.S. Limits of Justification: Gödel's Incompleteness Theorems, "
     "the Ontological Proof, and the Qur'an as External Revelation. "
-    "4th ed., rev. Palembang, 2026. 149 p. Open Access, CC BY-NC-ND 4.0."
+    "5th ed., rev. and enlarged. Palembang, 2026. 152 p. Open Access, CC BY-NC-ND 4.0."
 )
 
 # Порядок и границы тематических групп. Это только навигационный слой:

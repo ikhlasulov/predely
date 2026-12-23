@@ -1,5 +1,5 @@
 {
- "generated": "23.12.2026",
+ "generated": "24.12.2026",
  "nodes": [
   {
    "id": "https://ikhlasulov.github.io/predely/terms/akl.html",
@@ -518,10 +518,10 @@
    "url": "https://ikhlasulov.github.io/predely/articles/47-problema-ada.html"
   },
   {
-   "id": "https://ikhlasulov.github.io/predely/articles/48-vera-kak-vysshiy-akt-svobody-voli.html",
+   "id": "https://ikhlasulov.github.io/predely/articles/48-vera-kak-akt-svobody-voli.html",
    "kind": "article",
-   "title": "48. Вера как высший акт свободы воли",
-   "url": "https://ikhlasulov.github.io/predely/articles/48-vera-kak-vysshiy-akt-svobody-voli.html"
+   "title": "48. Вера как акт свободы воли",
+   "url": "https://ikhlasulov.github.io/predely/articles/48-vera-kak-akt-svobody-voli.html"
   },
   {
    "id": "https://ikhlasulov.github.io/predely/articles/49-struktura-obosnovaniya-i-etika-ubezhdeniya.html",
@@ -715,7 +715,7 @@
   },
   {
    "from": "https://ikhlasulov.github.io/predely/articles/01-metod-i-terminy.html",
-   "to": "https://ikhlasulov.github.io/predely/articles/48-vera-kak-vysshiy-akt-svobody-voli.html",
+   "to": "https://ikhlasulov.github.io/predely/articles/48-vera-kak-akt-svobody-voli.html",
    "kind": "xref"
   },
   {
@@ -905,7 +905,7 @@
   },
   {
    "from": "https://ikhlasulov.github.io/predely/articles/08-vtoraya-teorema-o-nepolnote.html",
-   "to": "https://ikhlasulov.github.io/predely/articles/48-vera-kak-vysshiy-akt-svobody-voli.html",
+   "to": "https://ikhlasulov.github.io/predely/articles/48-vera-kak-akt-svobody-voli.html",
    "kind": "xref"
   },
   {
@@ -1740,17 +1740,32 @@
   },
   {
    "from": "https://ikhlasulov.github.io/predely/articles/33-iskusstvennyy-intellekt-i-vmenenie.html",
-   "to": "https://ikhlasulov.github.io/predely/articles/66-amanat-i-otsutstvie-posrednika.html",
+   "to": "https://ikhlasulov.github.io/predely/articles/41-zlo-predopredelenie-i-vremya.html",
    "kind": "xref"
   },
   {
    "from": "https://ikhlasulov.github.io/predely/articles/33-iskusstvennyy-intellekt-i-vmenenie.html",
-   "to": "https://ikhlasulov.github.io/predely/terms/amanat.html",
+   "to": "https://ikhlasulov.github.io/predely/terms/vera.html",
+   "kind": "term"
+  },
+  {
+   "from": "https://ikhlasulov.github.io/predely/articles/33-iskusstvennyy-intellekt-i-vmenenie.html",
+   "to": "https://ikhlasulov.github.io/predely/terms/znamenie.html",
+   "kind": "term"
+  },
+  {
+   "from": "https://ikhlasulov.github.io/predely/articles/33-iskusstvennyy-intellekt-i-vmenenie.html",
+   "to": "https://ikhlasulov.github.io/predely/terms/nastroyka.html",
    "kind": "term"
   },
   {
    "from": "https://ikhlasulov.github.io/predely/articles/33-iskusstvennyy-intellekt-i-vmenenie.html",
    "to": "https://ikhlasulov.github.io/predely/terms/sintaksis.html",
+   "kind": "term"
+  },
+  {
+   "from": "https://ikhlasulov.github.io/predely/articles/33-iskusstvennyy-intellekt-i-vmenenie.html",
+   "to": "https://ikhlasulov.github.io/predely/terms/fitra.html",
    "kind": "term"
   },
   {
@@ -2040,7 +2055,7 @@
   },
   {
    "from": "https://ikhlasulov.github.io/predely/articles/40-skrytost-boga-fitra-i-al-fatra.html",
-   "to": "https://ikhlasulov.github.io/predely/articles/48-vera-kak-vysshiy-akt-svobody-voli.html",
+   "to": "https://ikhlasulov.github.io/predely/articles/48-vera-kak-akt-svobody-voli.html",
    "kind": "xref"
   },
   {
@@ -2050,11 +2065,6 @@
   },
   {
    "from": "https://ikhlasulov.github.io/predely/articles/47-problema-ada.html",
-   "to": "https://ikhlasulov.github.io/predely/articles/40-skrytost-boga-fitra-i-al-fatra.html",
-   "kind": "xref"
-  },
-  {
-   "from": "https://ikhlasulov.github.io/predely/articles/62-religioznoe-raznoobrazie-i-spor-o-ravnyh.html",
    "to": "https://ikhlasulov.github.io/predely/articles/40-skrytost-boga-fitra-i-al-fatra.html",
    "kind": "xref"
   },
@@ -2100,12 +2110,17 @@
   },
   {
    "from": "https://ikhlasulov.github.io/predely/articles/41-zlo-predopredelenie-i-vremya.html",
-   "to": "https://ikhlasulov.github.io/predely/articles/48-vera-kak-vysshiy-akt-svobody-voli.html",
+   "to": "https://ikhlasulov.github.io/predely/articles/48-vera-kak-akt-svobody-voli.html",
    "kind": "xref"
   },
   {
    "from": "https://ikhlasulov.github.io/predely/articles/41-zlo-predopredelenie-i-vremya.html",
    "to": "https://ikhlasulov.github.io/predely/articles/66-amanat-i-otsutstvie-posrednika.html",
+   "kind": "xref"
+  },
+  {
+   "from": "https://ikhlasulov.github.io/predely/articles/33-iskusstvennyy-intellekt-i-vmenenie.html",
+   "to": "https://ikhlasulov.github.io/predely/articles/41-zlo-predopredelenie-i-vremya.html",
    "kind": "xref"
   },
   {
@@ -2325,56 +2340,56 @@
   },
   {
    "from": "https://ikhlasulov.github.io/predely/articles/01-metod-i-terminy.html",
-   "to": "https://ikhlasulov.github.io/predely/articles/48-vera-kak-vysshiy-akt-svobody-voli.html",
+   "to": "https://ikhlasulov.github.io/predely/articles/48-vera-kak-akt-svobody-voli.html",
    "kind": "xref"
   },
   {
    "from": "https://ikhlasulov.github.io/predely/articles/08-vtoraya-teorema-o-nepolnote.html",
-   "to": "https://ikhlasulov.github.io/predely/articles/48-vera-kak-vysshiy-akt-svobody-voli.html",
+   "to": "https://ikhlasulov.github.io/predely/articles/48-vera-kak-akt-svobody-voli.html",
    "kind": "xref"
   },
   {
    "from": "https://ikhlasulov.github.io/predely/articles/40-skrytost-boga-fitra-i-al-fatra.html",
-   "to": "https://ikhlasulov.github.io/predely/articles/48-vera-kak-vysshiy-akt-svobody-voli.html",
+   "to": "https://ikhlasulov.github.io/predely/articles/48-vera-kak-akt-svobody-voli.html",
    "kind": "xref"
   },
   {
    "from": "https://ikhlasulov.github.io/predely/articles/41-zlo-predopredelenie-i-vremya.html",
-   "to": "https://ikhlasulov.github.io/predely/articles/48-vera-kak-vysshiy-akt-svobody-voli.html",
+   "to": "https://ikhlasulov.github.io/predely/articles/48-vera-kak-akt-svobody-voli.html",
    "kind": "xref"
   },
   {
    "from": "https://ikhlasulov.github.io/predely/articles/53-vneshnee-otkrovenie-i-koran-kak-transtsendentnaya-kommunikatsiya.html",
-   "to": "https://ikhlasulov.github.io/predely/articles/48-vera-kak-vysshiy-akt-svobody-voli.html",
+   "to": "https://ikhlasulov.github.io/predely/articles/48-vera-kak-akt-svobody-voli.html",
    "kind": "xref"
   },
   {
    "from": "https://ikhlasulov.github.io/predely/articles/65-pervichnoe-osnovanie-i-zamykanie-kruga-obosnovaniya.html",
-   "to": "https://ikhlasulov.github.io/predely/articles/48-vera-kak-vysshiy-akt-svobody-voli.html",
+   "to": "https://ikhlasulov.github.io/predely/articles/48-vera-kak-akt-svobody-voli.html",
    "kind": "xref"
   },
   {
    "from": "https://ikhlasulov.github.io/predely/articles/66-amanat-i-otsutstvie-posrednika.html",
-   "to": "https://ikhlasulov.github.io/predely/articles/48-vera-kak-vysshiy-akt-svobody-voli.html",
+   "to": "https://ikhlasulov.github.io/predely/articles/48-vera-kak-akt-svobody-voli.html",
    "kind": "xref"
   },
   {
-   "from": "https://ikhlasulov.github.io/predely/articles/48-vera-kak-vysshiy-akt-svobody-voli.html",
+   "from": "https://ikhlasulov.github.io/predely/articles/48-vera-kak-akt-svobody-voli.html",
    "to": "https://ikhlasulov.github.io/predely/terms/vera.html",
    "kind": "term"
   },
   {
-   "from": "https://ikhlasulov.github.io/predely/articles/48-vera-kak-vysshiy-akt-svobody-voli.html",
+   "from": "https://ikhlasulov.github.io/predely/articles/48-vera-kak-akt-svobody-voli.html",
    "to": "https://ikhlasulov.github.io/predely/terms/znamenie.html",
    "kind": "term"
   },
   {
-   "from": "https://ikhlasulov.github.io/predely/articles/48-vera-kak-vysshiy-akt-svobody-voli.html",
+   "from": "https://ikhlasulov.github.io/predely/articles/48-vera-kak-akt-svobody-voli.html",
    "to": "https://ikhlasulov.github.io/predely/terms/mera.html",
    "kind": "term"
   },
   {
-   "from": "https://ikhlasulov.github.io/predely/articles/48-vera-kak-vysshiy-akt-svobody-voli.html",
+   "from": "https://ikhlasulov.github.io/predely/articles/48-vera-kak-akt-svobody-voli.html",
    "to": "https://ikhlasulov.github.io/predely/terms/fitra.html",
    "kind": "term"
   },
@@ -2485,7 +2500,7 @@
   },
   {
    "from": "https://ikhlasulov.github.io/predely/articles/53-vneshnee-otkrovenie-i-koran-kak-transtsendentnaya-kommunikatsiya.html",
-   "to": "https://ikhlasulov.github.io/predely/articles/48-vera-kak-vysshiy-akt-svobody-voli.html",
+   "to": "https://ikhlasulov.github.io/predely/articles/48-vera-kak-akt-svobody-voli.html",
    "kind": "xref"
   },
   {
@@ -2500,11 +2515,6 @@
   },
   {
    "from": "https://ikhlasulov.github.io/predely/articles/61-eliminatsionnyy-analiz-mirovozzrencheskih-sistem.html",
-   "to": "https://ikhlasulov.github.io/predely/articles/53-vneshnee-otkrovenie-i-koran-kak-transtsendentnaya-kommunikatsiya.html",
-   "kind": "xref"
-  },
-  {
-   "from": "https://ikhlasulov.github.io/predely/articles/62-religioznoe-raznoobrazie-i-spor-o-ravnyh.html",
    "to": "https://ikhlasulov.github.io/predely/articles/53-vneshnee-otkrovenie-i-koran-kak-transtsendentnaya-kommunikatsiya.html",
    "kind": "xref"
   },
@@ -2591,6 +2601,11 @@
   {
    "from": "https://ikhlasulov.github.io/predely/articles/57-tahrif-raspyatie-i-spor-o-sotvorennosti-korana.html",
    "to": "https://ikhlasulov.github.io/predely/terms/vera.html",
+   "kind": "term"
+  },
+  {
+   "from": "https://ikhlasulov.github.io/predely/articles/57-tahrif-raspyatie-i-spor-o-sotvorennosti-korana.html",
+   "to": "https://ikhlasulov.github.io/predely/terms/kat-i-i-zanni.html",
    "kind": "term"
   },
   {
@@ -2805,16 +2820,6 @@
   },
   {
    "from": "https://ikhlasulov.github.io/predely/articles/62-religioznoe-raznoobrazie-i-spor-o-ravnyh.html",
-   "to": "https://ikhlasulov.github.io/predely/articles/40-skrytost-boga-fitra-i-al-fatra.html",
-   "kind": "xref"
-  },
-  {
-   "from": "https://ikhlasulov.github.io/predely/articles/62-religioznoe-raznoobrazie-i-spor-o-ravnyh.html",
-   "to": "https://ikhlasulov.github.io/predely/articles/53-vneshnee-otkrovenie-i-koran-kak-transtsendentnaya-kommunikatsiya.html",
-   "kind": "xref"
-  },
-  {
-   "from": "https://ikhlasulov.github.io/predely/articles/62-religioznoe-raznoobrazie-i-spor-o-ravnyh.html",
    "to": "https://ikhlasulov.github.io/predely/articles/61-eliminatsionnyy-analiz-mirovozzrencheskih-sistem.html",
    "kind": "xref"
   },
@@ -2880,7 +2885,7 @@
   },
   {
    "from": "https://ikhlasulov.github.io/predely/articles/65-pervichnoe-osnovanie-i-zamykanie-kruga-obosnovaniya.html",
-   "to": "https://ikhlasulov.github.io/predely/articles/48-vera-kak-vysshiy-akt-svobody-voli.html",
+   "to": "https://ikhlasulov.github.io/predely/articles/48-vera-kak-akt-svobody-voli.html",
    "kind": "xref"
   },
   {
@@ -2955,17 +2960,12 @@
   },
   {
    "from": "https://ikhlasulov.github.io/predely/articles/66-amanat-i-otsutstvie-posrednika.html",
-   "to": "https://ikhlasulov.github.io/predely/articles/48-vera-kak-vysshiy-akt-svobody-voli.html",
+   "to": "https://ikhlasulov.github.io/predely/articles/48-vera-kak-akt-svobody-voli.html",
    "kind": "xref"
   },
   {
    "from": "https://ikhlasulov.github.io/predely/articles/66-amanat-i-otsutstvie-posrednika.html",
    "to": "https://ikhlasulov.github.io/predely/articles/67-yadro-religii-interpretatsionnaya-sreda-i-prakticheskiy-uroven.html",
-   "kind": "xref"
-  },
-  {
-   "from": "https://ikhlasulov.github.io/predely/articles/33-iskusstvennyy-intellekt-i-vmenenie.html",
-   "to": "https://ikhlasulov.github.io/predely/articles/66-amanat-i-otsutstvie-posrednika.html",
    "kind": "xref"
   },
   {
@@ -3041,6 +3041,11 @@
   {
    "from": "https://ikhlasulov.github.io/predely/articles/67-yadro-religii-interpretatsionnaya-sreda-i-prakticheskiy-uroven.html",
    "to": "https://ikhlasulov.github.io/predely/terms/kat-i-i-zanni.html",
+   "kind": "term"
+  },
+  {
+   "from": "https://ikhlasulov.github.io/predely/articles/67-yadro-religii-interpretatsionnaya-sreda-i-prakticheskiy-uroven.html",
+   "to": "https://ikhlasulov.github.io/predely/terms/mera.html",
    "kind": "term"
   },
   {
@@ -3245,11 +3250,6 @@
   },
   {
    "from": "https://ikhlasulov.github.io/predely/articles/74-nachalo-ryada-i-ibn-taymiya.html",
-   "to": "https://ikhlasulov.github.io/predely/terms/kat-i-i-zanni.html",
-   "kind": "term"
-  },
-  {
-   "from": "https://ikhlasulov.github.io/predely/articles/74-nachalo-ryada-i-ibn-taymiya.html",
    "to": "https://ikhlasulov.github.io/predely/terms/strela-vremeni.html",
    "kind": "term"
   },
@@ -3330,12 +3330,12 @@
   },
   {
    "from": "https://ikhlasulov.github.io/predely/terms/akl.html",
-   "to": "https://ikhlasulov.github.io/predely/terms/subbrend.html",
+   "to": "https://ikhlasulov.github.io/predely/terms/mera.html",
    "kind": "related"
   },
   {
    "from": "https://ikhlasulov.github.io/predely/terms/akl.html",
-   "to": "https://ikhlasulov.github.io/predely/terms/immanentnoe-i-transtsendentnoe.html",
+   "to": "https://ikhlasulov.github.io/predely/terms/subbrend.html",
    "kind": "related"
   },
   {
@@ -3360,12 +3360,12 @@
   },
   {
    "from": "https://ikhlasulov.github.io/predely/terms/amanat.html",
-   "to": "https://ikhlasulov.github.io/predely/terms/strela-vremeni.html",
+   "to": "https://ikhlasulov.github.io/predely/terms/mera.html",
    "kind": "related"
   },
   {
    "from": "https://ikhlasulov.github.io/predely/terms/amanat.html",
-   "to": "https://ikhlasulov.github.io/predely/terms/triangulyatsiya.html",
+   "to": "https://ikhlasulov.github.io/predely/terms/strela-vremeni.html",
    "kind": "related"
   },
   {
@@ -3460,17 +3460,17 @@
   },
   {
    "from": "https://ikhlasulov.github.io/predely/terms/eliminatsionnyy-analiz.html",
+   "to": "https://ikhlasulov.github.io/predely/terms/vera.html",
+   "kind": "related"
+  },
+  {
+   "from": "https://ikhlasulov.github.io/predely/terms/eliminatsionnyy-analiz.html",
    "to": "https://ikhlasulov.github.io/predely/terms/znamenie.html",
    "kind": "related"
   },
   {
    "from": "https://ikhlasulov.github.io/predely/terms/eliminatsionnyy-analiz.html",
    "to": "https://ikhlasulov.github.io/predely/terms/strela-vremeni.html",
-   "kind": "related"
-  },
-  {
-   "from": "https://ikhlasulov.github.io/predely/terms/eliminatsionnyy-analiz.html",
-   "to": "https://ikhlasulov.github.io/predely/terms/vera.html",
    "kind": "related"
   },
   {
@@ -3520,12 +3520,12 @@
   },
   {
    "from": "https://ikhlasulov.github.io/predely/terms/fitra.html",
-   "to": "https://ikhlasulov.github.io/predely/terms/akl.html",
+   "to": "https://ikhlasulov.github.io/predely/terms/mera.html",
    "kind": "related"
   },
   {
    "from": "https://ikhlasulov.github.io/predely/terms/fitra.html",
-   "to": "https://ikhlasulov.github.io/predely/terms/mera.html",
+   "to": "https://ikhlasulov.github.io/predely/terms/akl.html",
    "kind": "related"
   },
   {
@@ -3605,12 +3605,12 @@
   },
   {
    "from": "https://ikhlasulov.github.io/predely/terms/isnad-i-matn.html",
-   "to": "https://ikhlasulov.github.io/predely/terms/vera.html",
+   "to": "https://ikhlasulov.github.io/predely/terms/mera.html",
    "kind": "related"
   },
   {
    "from": "https://ikhlasulov.github.io/predely/terms/isnad-i-matn.html",
-   "to": "https://ikhlasulov.github.io/predely/terms/mera.html",
+   "to": "https://ikhlasulov.github.io/predely/terms/vera.html",
    "kind": "related"
   },
   {
@@ -3695,22 +3695,22 @@
   },
   {
    "from": "https://ikhlasulov.github.io/predely/terms/kat-i-i-zanni.html",
-   "to": "https://ikhlasulov.github.io/predely/terms/znamenie.html",
-   "kind": "related"
-  },
-  {
-   "from": "https://ikhlasulov.github.io/predely/terms/kat-i-i-zanni.html",
    "to": "https://ikhlasulov.github.io/predely/terms/immanentnoe-i-transtsendentnoe.html",
    "kind": "related"
   },
   {
    "from": "https://ikhlasulov.github.io/predely/terms/kat-i-i-zanni.html",
-   "to": "https://ikhlasulov.github.io/predely/terms/strela-vremeni.html",
+   "to": "https://ikhlasulov.github.io/predely/terms/eliminatsionnyy-analiz.html",
    "kind": "related"
   },
   {
    "from": "https://ikhlasulov.github.io/predely/terms/kat-i-i-zanni.html",
-   "to": "https://ikhlasulov.github.io/predely/terms/eliminatsionnyy-analiz.html",
+   "to": "https://ikhlasulov.github.io/predely/terms/znamenie.html",
+   "kind": "related"
+  },
+  {
+   "from": "https://ikhlasulov.github.io/predely/terms/kat-i-i-zanni.html",
+   "to": "https://ikhlasulov.github.io/predely/terms/mera.html",
    "kind": "related"
   },
   {
@@ -3770,12 +3770,12 @@
   },
   {
    "from": "https://ikhlasulov.github.io/predely/terms/nastroyka.html",
-   "to": "https://ikhlasulov.github.io/predely/terms/immanentnoe-i-transtsendentnoe.html",
+   "to": "https://ikhlasulov.github.io/predely/terms/sintaksis.html",
    "kind": "related"
   },
   {
    "from": "https://ikhlasulov.github.io/predely/terms/nastroyka.html",
-   "to": "https://ikhlasulov.github.io/predely/terms/sintaksis.html",
+   "to": "https://ikhlasulov.github.io/predely/terms/immanentnoe-i-transtsendentnoe.html",
    "kind": "related"
   },
   {
@@ -3955,11 +3955,6 @@
   },
   {
    "from": "https://ikhlasulov.github.io/predely/terms/skrytost.html",
-   "to": "https://ikhlasulov.github.io/predely/terms/mera.html",
-   "kind": "related"
-  },
-  {
-   "from": "https://ikhlasulov.github.io/predely/terms/skrytost.html",
    "to": "https://ikhlasulov.github.io/predely/terms/fitra.html",
    "kind": "related"
   },
@@ -3976,6 +3971,11 @@
   {
    "from": "https://ikhlasulov.github.io/predely/terms/skrytost.html",
    "to": "https://ikhlasulov.github.io/predely/terms/kat-i-i-zanni.html",
+   "kind": "related"
+  },
+  {
+   "from": "https://ikhlasulov.github.io/predely/terms/skrytost.html",
+   "to": "https://ikhlasulov.github.io/predely/terms/mera.html",
    "kind": "related"
   },
   {
@@ -4085,6 +4085,11 @@
   },
   {
    "from": "https://ikhlasulov.github.io/predely/terms/subbrend.html",
+   "to": "https://ikhlasulov.github.io/predely/terms/mera.html",
+   "kind": "related"
+  },
+  {
+   "from": "https://ikhlasulov.github.io/predely/terms/subbrend.html",
    "to": "https://ikhlasulov.github.io/predely/terms/amanat.html",
    "kind": "related"
   },
@@ -4094,13 +4099,13 @@
    "kind": "related"
   },
   {
-   "from": "https://ikhlasulov.github.io/predely/terms/subbrend.html",
-   "to": "https://ikhlasulov.github.io/predely/terms/kat-i-i-zanni.html",
+   "from": "https://ikhlasulov.github.io/predely/terms/tahrif.html",
+   "to": "https://ikhlasulov.github.io/predely/terms/vera.html",
    "kind": "related"
   },
   {
    "from": "https://ikhlasulov.github.io/predely/terms/tahrif.html",
-   "to": "https://ikhlasulov.github.io/predely/terms/vera.html",
+   "to": "https://ikhlasulov.github.io/predely/terms/kat-i-i-zanni.html",
    "kind": "related"
   },
   {
@@ -4140,12 +4145,12 @@
   },
   {
    "from": "https://ikhlasulov.github.io/predely/terms/tavatur.html",
-   "to": "https://ikhlasulov.github.io/predely/terms/immanentnoe-i-transtsendentnoe.html",
+   "to": "https://ikhlasulov.github.io/predely/terms/kat-i-i-zanni.html",
    "kind": "related"
   },
   {
    "from": "https://ikhlasulov.github.io/predely/terms/tavatur.html",
-   "to": "https://ikhlasulov.github.io/predely/terms/kat-i-i-zanni.html",
+   "to": "https://ikhlasulov.github.io/predely/terms/immanentnoe-i-transtsendentnoe.html",
    "kind": "related"
   },
   {

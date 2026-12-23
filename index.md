@@ -5,10 +5,10 @@
 Энциклопедия
 # Пределы обоснования
 Энциклопедия по книге Ихласа Викулова
-Викулов Ихлас Сергеевич. О неполноте достаточно сложных формальных систем и пределах имманентного обоснования. Четвёртое издание, исправленное. 24 ноября 2026 г.
+Викулов Ихлас Сергеевич. О неполноте достаточно сложных формальных систем и пределах имманентного обоснования. Пятое издание, исправленное и дополненное. 24 декабря 2026 г.
 Теоремы Гёделя о неполноте, онтологическое доказательство и Коран как внешнее откровение.
 Поиск идёт по отдельным предложениям, а также по словарю, литературе, цитатам и приложениям.
-76 разделов · 3 приложения · 425 источников · 92 цитаты · 3624 тезиса
+76 разделов · 3 приложения · 425 источников · 96 цитат · 3643 тезиса
 ## Содержание
 [Полное содержание](https://ikhlasulov.github.io/predely/contents.html)
 Разделы идут в книжном порядке. Тематические группы — только навигация.
@@ -65,7 +65,7 @@
 - 46 [Конкуренты в профиле](https://ikhlasulov.github.io/predely/articles/46-konkurenty-v-profile.html)
 - 47 [Проблема ада](https://ikhlasulov.github.io/predely/articles/47-problema-ada.html)
 ### Вера, откровение, Писание
-- 48 [Вера как высший акт свободы воли](https://ikhlasulov.github.io/predely/articles/48-vera-kak-vysshiy-akt-svobody-voli.html)
+- 48 [Вера как акт свободы воли](https://ikhlasulov.github.io/predely/articles/48-vera-kak-akt-svobody-voli.html)
 - 49 [Структура обоснования и этика убеждения](https://ikhlasulov.github.io/predely/articles/49-struktura-obosnovaniya-i-etika-ubezhdeniya.html)
 - 50 [Свидетельство и проверка передачи](https://ikhlasulov.github.io/predely/articles/50-svidetelstvo-i-proverka-peredachi.html)
 - 51 [Разум, откровение и сомнение](https://ikhlasulov.github.io/predely/articles/51-razum-otkrovenie-i-somnenie.html)
@@ -97,7 +97,7 @@
 - 75 [Случай аль-Газали](https://ikhlasulov.github.io/predely/articles/75-sluchay-al-gazali.html)
 - 76 [Итоговое положение](https://ikhlasulov.github.io/predely/articles/76-itogovoe-polozhenie.html)
 ### Приложения
-- A [Приложение A. Карта сильнейших возражений и ответов](https://ikhlasulov.github.io/predely/objections.html)
+- A [Приложение A. Карта основных возражений и ответов](https://ikhlasulov.github.io/predely/objections.html)
 - B [Приложение B. Словарь терминов](https://ikhlasulov.github.io/predely/glossary.html)
 - C [Приложение C. Сравнительная матрица мировоззренческих систем](https://ikhlasulov.github.io/predely/systems.html)
 [Все разделы и приложения →](https://ikhlasulov.github.io/predely/contents.html)
@@ -105,7 +105,7 @@
 - [Указатель А–Я](https://ikhlasulov.github.io/predely/index-a-z.html)
 - [Словарь терминов](https://ikhlasulov.github.io/predely/glossary.html)
 - [Литература](https://ikhlasulov.github.io/predely/bibliography.html) 425
-- [Аяты и хадисы](https://ikhlasulov.github.io/predely/quotes.html) 92
+- [Аяты и хадисы](https://ikhlasulov.github.io/predely/quotes.html) 96
 - [Возражения и ответы](https://ikhlasulov.github.io/predely/objections.html) 68
 - [Мировоззренческие системы](https://ikhlasulov.github.io/predely/systems.html) 31
 - [Теоремы и формулировки](https://ikhlasulov.github.io/predely/theorems.html)

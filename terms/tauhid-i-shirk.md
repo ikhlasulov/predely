@@ -12,7 +12,7 @@
 
 - https://ikhlasulov.github.io/predely/articles/46-konkurenty-v-profile.html#p5-s6 — «Открытый теизм утрачивает знание, эманация утрачивает волю, деизм утрачивает сообщение, а таухид удерживает все четыре строки без платы.»
 - https://ikhlasulov.github.io/predely/articles/61-eliminatsionnyy-analiz-mirovozzrencheskih-sistem.html#p11-s1 — «Мы испытываем саму систему таухида тем же критерием, и асимметрия не допускается.»
-- https://ikhlasulov.github.io/predely/articles/63-traditsii-vostoka-i-novye-dvizheniya.html#p3-s1 — «Сикхизм ближе всех к таухиду по формуле, потому что единый бесформенный Творец стоит без аватар и без сына [240], [313].»
+- https://ikhlasulov.github.io/predely/articles/63-traditsii-vostoka-i-novye-dvizheniya.html#p3-s1 — «Сикхизм близок к таухиду по формуле, потому что единый бесформенный Творец стоит без аватар и без сына [240], [313].»
 - https://ikhlasulov.github.io/predely/systems.html#list1-1-s1 — «Ислам (таухид) не отсекается.»
 
 ## Связанные термины

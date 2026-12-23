@@ -799,7 +799,7 @@ def write_llms(ctx: dict) -> None:
     L.append(
         "> EN: A Russian-language static encyclopedia built on the book "
         "'On the Incompleteness of Sufficiently Complex Formal Systems "
-        "and the Limits of Immanent Justification' by Ikhlas Vikulov (4th ed., "
+        "and the Limits of Immanent Justification' by Ikhlas Vikulov (5th ed., "
         "2026): Gödel's incompleteness theorems, fine-tuning, consciousness, "
         "arguments about God, the Qur'an as external revelation, elimination "
         f"analysis. {len(arts)} sections, {len(terms)} glossary terms, "
@@ -816,7 +816,7 @@ def write_llms(ctx: dict) -> None:
     L.append(
         "> RU: Статическая энциклопедия по книге Викулова И. С. "
         "«О неполноте достаточно сложных формальных систем и пределах "
-        "имманентного обоснования» (четвёртое издание, 24 ноября 2026 г.). "
+        "имманентного обоснования» (пятое издание, 24 декабря 2026 г.). "
         "Теоремы Гёделя, тонкая настройка, сознание, аргументы о Боге, "
         "Коран как внешнее откровение, элиминационный анализ. "
         f"{len(arts)} разделов, {len(terms)} терминов, {n_quotes} цитат, "
@@ -907,7 +907,7 @@ def write_llms_full(ctx: dict) -> None:
         "",
         "> Полный текст энциклопедии по книге Викулова И. С. «О неполноте "
         "достаточно сложных формальных систем и пределах имманентного "
-        "обоснования» (четвёртое издание, 24 ноября 2026 г.). "
+        "обоснования» (пятое издание, 24 декабря 2026 г.). "
         f"Карта сайта: {abs_url('llms.txt')}. "
         f"HTML-версия: {config.SITE_URL}. Лицензия CC BY-NC-ND 4.0.",
         "",
