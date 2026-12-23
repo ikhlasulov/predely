@@ -52,7 +52,9 @@ def page_shell(
     desc = description or config.SITE_DESCRIPTION
     katex_head = ""
     katex_scripts = ""
-    if page_kind in ("article", "term", "theorems"):
+    # KaTeX нужен не только статьям: формулы встречаются и в приложениях
+    # (например, objections.html и systems.html). Ориентируемся на разметку.
+    if page_kind in ("article", "term", "theorems") or 'class="tex"' in content or 'class="tex ' in content:
         katex_head = f'<link rel="stylesheet" href="{root}assets/katex/katex.min.css">'
         katex_scripts = (
             f'<script defer src="{root}assets/katex/katex.min.js"></script>'
