@@ -106,6 +106,7 @@ def page_shell(
       <a href="{root}glossary.html">Словарь</a>
       <a href="{root}bibliography.html">Литература</a>
       <a href="{root}about.html">О книге</a>
+      <a href="https://ikhlasulov.github.io/predely-legacy/" title="Версия для Internet Explorer 11 и других устаревших браузеров">Для старых браузеров</a>
     </nav>
     <button class="icon-button theme-toggle" id="theme-toggle" type="button"
             aria-label="Переключить тему" title="Светлая или тёмная тема">
@@ -146,6 +147,7 @@ def page_shell(
       <a href="{root}about.html">О книге</a>
       <a href="{root}{config.PDF_NAME}" download="{config.PDF_NAME}">Скачать PDF</a>
       <a href="{config.LICENSE_URL}" rel="license">Лицензия {esc(config.LICENSE)}</a>
+      <a href="https://ikhlasulov.github.io/predely-legacy/">Для старых браузеров (IE11)</a>
     </div>
   </div>
 </footer>
@@ -964,6 +966,13 @@ def render_about(site: Site) -> str:
         <p class="citation-text">Викулов, И. С. (2026). <em>{esc(config.CITATION_TITLE)}</em>.
         Zenodo. <a href="{config.DOI_URL}">{config.DOI_URL}</a></p>
         <p><a href="{config.PDF_NAME}" download="{config.PDF_NAME}">Скачать PDF книги</a></p>
+      </section>
+      <section class="article-section" id="legacy">
+        <h2>Версия для старых браузеров</h2>
+        <p class="prose">Основная версия сайта рассчитана на современные браузеры.
+        Для Internet Explorer 11 и других устаревших браузеров предназначена
+        отдельная legacy-версия с тем же текстом, поиском, словарём и формулами:
+        <a href="https://ikhlasulov.github.io/predely-legacy/">«Пределы обоснования» для старых браузеров</a>.</p>
       </section>
     </div>
   </div>

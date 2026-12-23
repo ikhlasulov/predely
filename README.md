@@ -16,7 +16,8 @@
   <a href="https://doi.org/10.5281/zenodo.24498693"><img src="https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24498693-blue" alt="DOI"/></a>
 </p>
 
-<p align="center"><strong>Сайт:</strong> <a href="https://ikhlasulov.github.io/predely/">ikhlasulov.github.io/predely</a></p>
+<p align="center"><strong>Сайт:</strong> <a href="https://ikhlasulov.github.io/predely/">ikhlasulov.github.io/predely</a><br>
+<strong>Для старых браузеров (IE11):</strong> <a href="https://ikhlasulov.github.io/predely-legacy/">ikhlasulov.github.io/predely-legacy</a></p>
 
 <p align="center">
   <img src="assets/img/cover.webp" alt="Обложка книги «Пределы обоснования»" width="260"/>

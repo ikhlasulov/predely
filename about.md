@@ -24,4 +24,6 @@ Vikulov I.S. Limits of Justification: Gödel's Incompleteness Theorems, the Onto
 ## Цитирование
 Викулов, И. С. (2026). *О неполноте достаточно сложных формальных систем и пределах имманентного обоснования*. Zenodo. [https://doi.org/10.5281/zenodo.24498693](https://doi.org/10.5281/zenodo.24498693)
 [Скачать PDF книги](https://ikhlasulov.github.io/predely/predely-obosnovaniya.pdf)
+## Версия для старых браузеров
+Основная версия сайта рассчитана на современные браузеры. Для Internet Explorer 11 и других устаревших браузеров предназначена отдельная legacy-версия с тем же текстом, поиском, словарём и формулами: [«Пределы обоснования» для старых браузеров](https://ikhlasulov.github.io/predely-legacy/).
 
