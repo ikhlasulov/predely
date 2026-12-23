@@ -545,7 +545,7 @@ class Renderer:
 
     def target_title(self, target: str) -> str:
         if target == "A":
-            return "Приложение А. Карта сильнейших возражений и ответов"
+            return "Приложение А. Карта основных возражений и ответов"
         if target == "B":
             return "Приложение Б. Словарь терминов"
         if target == "C":

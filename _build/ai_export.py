@@ -945,7 +945,7 @@ def write_llms_full(ctx: dict) -> None:
     p_a = appendices.get("objections")
     if p_a:
         _appendix_block(
-            "Приложение А. Карта сильнейших возражений и ответов",
+            "Приложение А. Карта основных возражений и ответов",
             html_to_md(_prepare_main(p_a), markers=False, base=p_a["url"]))
 
     # Приложение Б — словарь терминов

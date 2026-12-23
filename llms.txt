@@ -172,7 +172,7 @@
 - [Словарь терминов](https://ikhlasulov.github.io/predely/glossary.html) ([md](https://ikhlasulov.github.io/predely/glossary.md)): Словарь терминов книги «Пределы обоснования».
 - [Литература](https://ikhlasulov.github.io/predely/bibliography.html) ([md](https://ikhlasulov.github.io/predely/bibliography.md)): Полный список литературы книги «Пределы обоснования».
 - [Аяты и хадисы](https://ikhlasulov.github.io/predely/quotes.html) ([md](https://ikhlasulov.github.io/predely/quotes.md)): Указатель цитат Корана и хадисов в книге «Пределы обоснования».
-- [Карта сильнейших возражений и ответов](https://ikhlasulov.github.io/predely/objections.html) ([md](https://ikhlasulov.github.io/predely/objections.md)): Приложение А книги «Пределы обоснования»: возражения и ответы.
+- [Карта основных возражений и ответов](https://ikhlasulov.github.io/predely/objections.html) ([md](https://ikhlasulov.github.io/predely/objections.md)): Приложение А книги «Пределы обоснования»: возражения и ответы.
 - [Сравнительная матрица мировоззренческих систем](https://ikhlasulov.github.io/predely/systems.html) ([md](https://ikhlasulov.github.io/predely/systems.md)): Приложение В книги «Пределы обоснования»: сравнительная матрица систем.
 - [Теоремы и ключевые формулировки](https://ikhlasulov.github.io/predely/theorems.html) ([md](https://ikhlasulov.github.io/predely/theorems.md)): Точные формулировки теорем Гёделя о неполноте из книги «Пределы обоснования».
 - [Категории](https://ikhlasulov.github.io/predely/categories.html) ([md](https://ikhlasulov.github.io/predely/categories.md)): Тематические категории статей энциклопедии.

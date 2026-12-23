@@ -309,7 +309,7 @@ def build_search_records(site: Site) -> list[dict]:
                             text=item_text,
                             url=f"objections.html#{item['anchor']}",
                             order=base + block_index * 1000 + item["number"],
-                            articleTitle="Приложение А. Карта сильнейших возражений и ответов",
+                            articleTitle="Приложение А. Карта основных возражений и ответов",
                             num=sec.num,
                             para=f"пункт {item['number']}",
                             number=item["number"],

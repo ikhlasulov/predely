@@ -707,7 +707,7 @@ def render_objections(site: Site) -> str:
     content = f"""
 {crumbs("", [("index.html", "Главная"), ("contents.html", "Содержание"), (None, "Приложение А")])}
 <header class="page-header">
-  <h1>Карта сильнейших возражений и ответов</h1>
+  <h1>Карта основных возражений и ответов</h1>
   <p class="page-subtitle">Приложение А · {n_obj} {plural(n_obj, "пункт", "пункта", "пунктов")}</p>
 </header>
 <div class="filter-row"><label for="objections-filter">Фильтр по возражению</label>
@@ -717,7 +717,7 @@ def render_objections(site: Site) -> str:
 """
     return page_shell(
         site,
-        title="Карта сильнейших возражений и ответов",
+        title="Карта основных возражений и ответов",
         content=content,
         root="",
         active="objections",
