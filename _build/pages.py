@@ -943,7 +943,7 @@ def render_about(site: Site) -> str:
         <table class="meta-table">
           <tr><th>Автор</th><td>{esc(config.AUTHOR)}</td></tr>
           <tr><th>Название</th><td>{esc(config.BOOK_TITLE)}</td></tr>
-          <tr><th>Краткое название</th><td>{esc(front.get("short_title", ""))}</td></tr>
+          <tr><th>Краткое название</th><td>{esc(config.BOOK_SHORT_TITLE)}</td></tr>
           <tr><th>Издание</th><td>{esc(config.EDITION)}</td></tr>
           <tr><th>Дата</th><td>{esc(config.BOOK_DATE)}</td></tr>
           <tr><th>Издатель</th><td>{esc(config.PUBLISHER)}</td></tr>
