@@ -25,7 +25,7 @@ AUTHOR = "Викулов Ихлас Сергеевич"
 AUTHOR_LATIN = "Vikulov I. S."
 EDITION = "Пятое издание, исправленное и дополненное"
 BOOK_DATE = "24 декабря 2026 г."
-PUBLISHER = "математика"
+PUBLISHER = "Zenodo"
 LICENSE = "CC BY-NC-ND 4.0"
 LICENSE_URL = "https://creativecommons.org/licenses/by-nc-nd/4.0/deed.ru"
 # Пути к исходникам книги не входят в репозиторий. Для локальной сборки
