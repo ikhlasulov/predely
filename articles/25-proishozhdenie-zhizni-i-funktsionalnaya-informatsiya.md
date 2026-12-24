@@ -38,7 +38,7 @@
 - [210] Кунин Е. В., Новожилов А. С. Origin and Evolution of the Genetic Code: The Universal Enigma // IUBMB Life. 2009. Т. 61, № 2. С. 99–111
 - [222] Левинтал С. Are There Pathways for Protein Folding? // Journal de Chimie Physique. 1968. Т. 65. С. 44–45
 - [244] Миллер С. Л. A Production of Amino Acids Under Possible Primitive Earth Conditions // Science. 1953. Т. 117. С. 528–529
-- [321] Состак Дж., Бартель Д., Луизи П. Synthesizing Life // Nature. 2001. Т. 409. С. 387–390
+- [321] Шостак Дж., Бартель Д., Луизи П. Synthesizing Life // Nature. 2001. Т. 409. С. 387–390
 - [369] Хазен Р. и др. Functional Information and the Emergence of Biocomplexity // Proceedings of the National Academy of Sciences. 2007. Т. 104. С. 8574–8581
 - [405] Шапиро Р. Origins: A Skeptic's Guide to the Creation of Life in the Universe. Summit Books, 1986
 - [406] Шарф К. и др. A Strategy for Origins of Life Research // Astrobiology. 2015. Т. 15, № 12. С. 1031–1042

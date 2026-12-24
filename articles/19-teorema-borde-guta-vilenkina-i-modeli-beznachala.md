@@ -32,7 +32,7 @@
 - [70] Бойовальд М. Absence of a Singularity in Loop Quantum Cosmology // Physical Review Letters. 2001. Т. 86. С. 5227–5230
 - [73] Борде А., Гут А. Х., Виленкин А. Inflationary Spacetimes Are Not Past-Complete // Physical Review Letters. 2003. Т. 90. Ст. 151301
 - [94] Вехус И. К., Эриксен Х. К. A Search for Concentric Circles in the 7 Year Wilkinson Microwave Anisotropy Probe Temperature Sky Maps // The Astrophysical Journal Letters. 2011. Т. 733. L29
-- [213] Кэрролл Ш. Б., Чен Дж. Spontaneous Inflation… arXiv:hep-th/0410270. 2004
+- [213] Кэрролл Ш. М., Чен Дж. Spontaneous Inflation… arXiv:hep-th/0410270. 2004
 - [245] Митани А., Виленкин А. Instability of an Emergent Universe // Journal of Cosmology and Astroparticle Physics. 2014. № 5. Ст. 006. (arXiv:1403.0818.)
 - [249] Мосс А., Скотт Д., Зибин Дж. Is There Evidence for Conformal Circular Structures in the Cosmic Microwave Background? // Journal of Cosmology and Astroparticle Physics. 2011. № 04. Ст. 033
 - [281] Пенроуз Р. Cycles of Time. Bodley Head, 2010

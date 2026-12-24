@@ -33,7 +33,7 @@
 - https://ikhlasulov.github.io/predely/articles/53-vneshnee-otkrovenie-i-koran-kak-transtsendentnaya-kommunikatsiya.html#p1-s4 — «Это внешнее откровение, исходящее от Бога, находящегося вне синтаксиса вселенной.»
 - https://ikhlasulov.github.io/predely/articles/61-eliminatsionnyy-analiz-mirovozzrencheskih-sistem.html#p2-s4 — «Сохранение информации следует из различения синтаксиса и кода.»
 - https://ikhlasulov.github.io/predely/articles/65-pervichnoe-osnovanie-i-zamykanie-kruga-obosnovaniya.html#p3-s5 — «Внутренние аксиомы входят в систему и в её синтаксис, а основание не входит ни в систему, ни в её синтаксис и остаётся условием самой возможности синтаксиса.»
-- https://ikhlasulov.github.io/predely/articles/73-nauka-i-religiya.html#p1-s6 — «Пятая модель есть асимметрия чтения и сообщения, в которой наука читает синтаксис творения изнутри системы, а Писание сообщает семантику основания извне системы.»
+- https://ikhlasulov.github.io/predely/articles/73-nauka-i-religiya.html#p1-s6 — «Пятая модель есть иерархия чтения и сообщения, в которой наука читает синтаксис творения изнутри системы под руководством Писания, а Писание сообщает семантику основания извне системы и судит всякое чтение.»
 - https://ikhlasulov.github.io/predely/objections.html#list1-28-s1 — «Возражение о скором обретении сознания искусственным интеллектом не подкреплено: ИИ не живое существо, души и прав животных не имеет, индикаторные условия не исполнены ни одной архитектурой, вычисление есть синтаксис, а вменение из функции не выводится (раздел об искусственном интеллекте).»
 
 ## Связанные термины

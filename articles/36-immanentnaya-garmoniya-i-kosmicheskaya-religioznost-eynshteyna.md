@@ -69,7 +69,7 @@
 
 - [3] Pew Research Center. The Future of World Religions: Population Growth Projections, 2010–2050. Washington: Pew Research Center, 2015
 - [15] аль-Бируни. Тахдид нихайат аль-амакин / пер. А. К. Джамиля Али. AUB, 1967
-- [36] Аспект А., Далибар Ж., Роже Ж. Experimental Test of Bell's Inequalities Using Time-Varying Analyzers // Physical Review Letters. 1982. Т. 49, № 25. С. 1804–1807
+- [36] Аспе А., Далибар Ж., Роже Ж. Experimental Test of Bell's Inequalities Using Time-Varying Analyzers // Physical Review Letters. 1982. Т. 49, № 25. С. 1804–1807
 - [50] Белл Дж. С. On the Einstein Podolsky Rosen Paradox // Physics. 1964. Т. 1, № 3. С. 195–200
 - [71] Бом Д. A Suggested Interpretation of the Quantum Theory in Terms of Hidden Variables. I // Physical Review. 1952. Т. 85, № 2. С. 166–179
 - [106] Гейзенберг В. Über den anschaulichen Inhalt der quantentheoretischen Kinematik und Mechanik // Zeitschrift für Physik. 1927. Т. 43. С. 172–198

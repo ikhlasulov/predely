@@ -18,11 +18,11 @@
 - https://ikhlasulov.github.io/predely/articles/42-atributy-boga.html#p3-s4 — ««Нет (никого и) ничего подобного Ему, и Он — Всеслышащий, Всевидящий» (аш-Шура, 11; цитата приведена в разделе о первичном основании).»
 - https://ikhlasulov.github.io/predely/articles/49-struktura-obosnovaniya-i-etika-ubezhdeniya.html#p1-s7 — «Остановка строится на безусловном, положенном вне системы (раздел о первичном основании).»
 - https://ikhlasulov.github.io/predely/articles/53-vneshnee-otkrovenie-i-koran-kak-transtsendentnaya-kommunikatsiya.html#p4-s9 — «Коран есть сообщение Того, Кто вне системы, а не аксиома системы (раздел о первичном основании).»
-- https://ikhlasulov.github.io/predely/articles/61-eliminatsionnyy-analiz-mirovozzrencheskih-sistem.html#p41-s1 — «Замыкание круга обоснования на первичном основании есть предмет следующего раздела.»
+- https://ikhlasulov.github.io/predely/articles/61-eliminatsionnyy-analiz-mirovozzrencheskih-sistem.html#p41-s1 — «Замыкание круга обоснования на первичном основании есть предмет раздела о первичном основании и замыкании круга обоснования.»
 - https://ikhlasulov.github.io/predely/articles/65-pervichnoe-osnovanie-i-zamykanie-kruga-obosnovaniya.html#p4-s2 — «Он есть первичное основание и не является системой аксиом и правил вывода, требующей собственного обоснования.»
 - https://ikhlasulov.github.io/predely/objections.html#list1-4-s2 — «Цепочка исследования и всякая формализация калама суть достаточно сложные системы, а последний шаг есть вера, а не вывод, и это подтверждает тезис (раздел о первичном основании).»
 
 ## Связанные термины
 
-[Мера](https://ikhlasulov.github.io/predely/terms/mera.html), [Синтаксис](https://ikhlasulov.github.io/predely/terms/sintaksis.html), [Вера](https://ikhlasulov.github.io/predely/terms/vera.html), [Знамение](https://ikhlasulov.github.io/predely/terms/znamenie.html), [Имманентное и трансцендентное](https://ikhlasulov.github.io/predely/terms/immanentnoe-i-transtsendentnoe.html), [Источник](https://ikhlasulov.github.io/predely/terms/istochnik.html)
+[Мера](https://ikhlasulov.github.io/predely/terms/mera.html), [Синтаксис](https://ikhlasulov.github.io/predely/terms/sintaksis.html), [Вера](https://ikhlasulov.github.io/predely/terms/vera.html), [Стрела времени](https://ikhlasulov.github.io/predely/terms/strela-vremeni.html), [Знамение](https://ikhlasulov.github.io/predely/terms/znamenie.html), [Имманентное и трансцендентное](https://ikhlasulov.github.io/predely/terms/immanentnoe-i-transtsendentnoe.html)
 

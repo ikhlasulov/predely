@@ -31,13 +31,13 @@
 
 **Ссылки из этой статьи:** https://ikhlasulov.github.io/predely/articles/15-ekonomiya-osnovaniya-tonkaya-nastroyka-i-prostota-istochnika.html, https://ikhlasulov.github.io/predely/articles/48-vera-kak-akt-svobody-voli.html
 
-**Ссылки на эту статью:** https://ikhlasulov.github.io/predely/articles/02-dvoynaya-lovushka-nauchnogo-realizma.html, https://ikhlasulov.github.io/predely/articles/15-ekonomiya-osnovaniya-tonkaya-nastroyka-i-prostota-istochnika.html, https://ikhlasulov.github.io/predely/articles/23-triangulyatsiya-i-profil-istochnika.html, https://ikhlasulov.github.io/predely/articles/35-epistemologiya-materializma.html, https://ikhlasulov.github.io/predely/articles/36-immanentnaya-garmoniya-i-kosmicheskaya-religioznost-eynshteyna.html, https://ikhlasulov.github.io/predely/articles/42-atributy-boga.html, https://ikhlasulov.github.io/predely/articles/49-struktura-obosnovaniya-i-etika-ubezhdeniya.html, https://ikhlasulov.github.io/predely/articles/53-vneshnee-otkrovenie-i-koran-kak-transtsendentnaya-kommunikatsiya.html
+**Ссылки на эту статью:** https://ikhlasulov.github.io/predely/articles/02-dvoynaya-lovushka-nauchnogo-realizma.html, https://ikhlasulov.github.io/predely/articles/15-ekonomiya-osnovaniya-tonkaya-nastroyka-i-prostota-istochnika.html, https://ikhlasulov.github.io/predely/articles/23-triangulyatsiya-i-profil-istochnika.html, https://ikhlasulov.github.io/predely/articles/35-epistemologiya-materializma.html, https://ikhlasulov.github.io/predely/articles/36-immanentnaya-garmoniya-i-kosmicheskaya-religioznost-eynshteyna.html, https://ikhlasulov.github.io/predely/articles/42-atributy-boga.html, https://ikhlasulov.github.io/predely/articles/49-struktura-obosnovaniya-i-etika-ubezhdeniya.html, https://ikhlasulov.github.io/predely/articles/53-vneshnee-otkrovenie-i-koran-kak-transtsendentnaya-kommunikatsiya.html, https://ikhlasulov.github.io/predely/articles/61-eliminatsionnyy-analiz-mirovozzrencheskih-sistem.html
 
 **Ключевые понятия:** https://ikhlasulov.github.io/predely/terms/vera.html, https://ikhlasulov.github.io/predely/terms/pervichnoe-osnovanie.html, https://ikhlasulov.github.io/predely/terms/sintaksis.html, https://ikhlasulov.github.io/predely/terms/slozhnost.html, https://ikhlasulov.github.io/predely/terms/formalnaya-sistema.html
 
 ## Источники
 
-- [147] Доукинз Р. The God Delusion. Boston: Houghton Mifflin, 2006
+- [147] Докинз Р. The God Delusion. Boston: Houghton Mifflin, 2006
 - [164] Ибн Таймия. Маджму' аль-фатава [Собрание фетв]
 
 ---

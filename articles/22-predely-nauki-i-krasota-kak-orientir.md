@@ -24,10 +24,10 @@
 ## Источники
 
 - [102] Вулперт Д. Physical Limits of Inference // Physica D. 2008. Т. 237, № 9. С. 1257–1281
-- [142] Джорджи Г., Глоушоу С. Unity of All Elementary-Particle Forces // Physical Review Letters. 1974. Т. 32, № 8. С. 438–441
+- [142] Джорджи Г., Глэшоу Ш. Unity of All Elementary-Particle Forces // Physical Review Letters. 1974. Т. 32, № 8. С. 438–441
 - [182] Кеплер И. Astronomia Nova. Прага, 1609
 - [183] Кеплер И. Mysterium Cosmographicum. Тюбинген, 1596
-- [194] Коллаборация Супер-Камиоканде (Абэ К. и др.). Search for Proton Decay via p-e+pi0 and p-mu+pi0 in 0.31 Megaton-Year Exposure of the Super-Kamiokande Water Cherenkov Detector // Physical Review D. 2017. Т. 95. 012004
+- [194] Коллаборация Супер-Камиоканде (Абэ К. и др.). Search for Proton Decay via p→ e^+pi^0 and p→mu^+pi^0 in 0.31 Megaton-Year Exposure of the Super-Kamiokande Water Cherenkov Detector // Physical Review D. 2017. Т. 95. 012004
 - [208] Куббитт Т., Перес-Гарсия Д., Вольф М. Undecidability of the Spectral Gap // Nature. 2015. Т. 528. С. 207–211
 - [286] Перлмуттер С. и др. Measurements of Omega and Lambda from 42 High-Redshift Supernovae // The Astrophysical Journal. 1999. Т. 517. С. 565–586
 - [305] Рисс А. Г. и др. Observational Evidence from Supernovae for an Accelerating Universe and a Cosmological Constant // The Astronomical Journal. 1998. Т. 116. С. 1009–1038

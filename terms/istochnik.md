@@ -23,10 +23,10 @@
 - https://ikhlasulov.github.io/predely/articles/46-konkurenty-v-profile.html#p1-s1 — «Промежуточные метафизики проверяются по тому, что удерживают, чем платят и чем заменяют, а мерилом служит профиль Источника.»
 - https://ikhlasulov.github.io/predely/articles/53-vneshnee-otkrovenie-i-koran-kak-transtsendentnaya-kommunikatsiya.html#p5-s6 — «Обе функции принадлежат одному Источнику, и чтение знамений откровением не отменяется.»
 - https://ikhlasulov.github.io/predely/articles/55-koran-v-pozdneantichnom-kontekste-i-istoricheskiy-muhammad.html#p4-s3 — «Источник враждебен и поэтому независим; он лежит в пределах жизни общины.»
-- https://ikhlasulov.github.io/predely/articles/61-eliminatsionnyy-analiz-mirovozzrencheskih-sistem.html#p1-s1 — «Профиль Источника, установленный триангуляцией, и требование откровения, установленное предыдущим разделом, задают фильтр мировоззренческих систем, которые претендуют на изложение отношения Творца к творению.»
+- https://ikhlasulov.github.io/predely/articles/61-eliminatsionnyy-analiz-mirovozzrencheskih-sistem.html#p1-s1 — «Профиль Источника, установленный триангуляцией, и требование откровения, установленное разделом о внешнем откровении, задают фильтр мировоззренческих систем, которые претендуют на изложение отношения Творца к творению.»
 - https://ikhlasulov.github.io/predely/systems.html#p1-s1 — «Каждой системе сопоставлено положение, которым её отсекает профиль Источника.»
 
 ## Связанные термины
 
-[Настройка](https://ikhlasulov.github.io/predely/terms/nastroyka.html), [Профиль Источника](https://ikhlasulov.github.io/predely/terms/profil-istochnika.html), [Синтаксис](https://ikhlasulov.github.io/predely/terms/sintaksis.html), [Вера](https://ikhlasulov.github.io/predely/terms/vera.html), [Мера](https://ikhlasulov.github.io/predely/terms/mera.html), [Стрела времени](https://ikhlasulov.github.io/predely/terms/strela-vremeni.html)
+[Профиль Источника](https://ikhlasulov.github.io/predely/terms/profil-istochnika.html), [Настройка](https://ikhlasulov.github.io/predely/terms/nastroyka.html), [Синтаксис](https://ikhlasulov.github.io/predely/terms/sintaksis.html), [Стрела времени](https://ikhlasulov.github.io/predely/terms/strela-vremeni.html), [Вера](https://ikhlasulov.github.io/predely/terms/vera.html), [Мера](https://ikhlasulov.github.io/predely/terms/mera.html)
 

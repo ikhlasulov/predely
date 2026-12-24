@@ -45,7 +45,7 @@ PDF_FILE = _source_path(
     "PREDELY_PDF_FILE", ROOT / "build" / "predely-obosnovaniya.pdf"
 )
 PDF_NAME = "predely-obosnovaniya.pdf"
-DOI_URL = "https://doi.org/10.5281/zenodo.25578236"
+DOI_URL = "https://doi.org/10.5281/zenodo.25596821"
 CITATION_TITLE = "О неполноте достаточно сложных формальных систем и пределах имманентного обоснования"
 CITATION_APA = (
     "Викулов, И. С. (2026). О неполноте достаточно сложных формальных систем "
@@ -54,7 +54,7 @@ CITATION_APA = (
 IMPRINT = (
     "Vikulov I.S. Limits of Justification: Gödel's Incompleteness Theorems, "
     "the Ontological Proof, and the Qur'an as External Revelation. "
-    "5th ed., rev. and enlarged. Palembang, 2026. 152 p. Open Access, CC BY-NC-ND 4.0."
+    "5th ed., rev. and enlarged. Palembang, 2026. 153 p. Open Access, CC BY-NC-ND 4.0."
 )
 
 # Порядок и границы тематических групп. Это только навигационный слой:

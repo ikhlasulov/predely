@@ -12,7 +12,7 @@
 
 - https://ikhlasulov.github.io/predely/articles/01-metod-i-terminy.html#list1-11-s1 — «Аманатом называется бремя свободы воли и личной ответственности, предложенное небесам, земле и горам и принятое человеком (аль-Ахзаб, 72).»
 - https://ikhlasulov.github.io/predely/articles/31-smert-voskresenie-i-tozhdestvo-lichnosti.html#p1-s6 — «Аманат вменяется лично, и вменение не конвенционально.»
-- https://ikhlasulov.github.io/predely/articles/41-zlo-predopredelenie-i-vremya.html#p9-s4 — «Книга, выданная развернувшему (аль-Исра, 13; цитата приведена в разделе об аманате), читается вне энтропийного распада.»
+- https://ikhlasulov.github.io/predely/articles/41-zlo-predopredelenie-i-vremya.html#p9-s4 — «Книга, выданная развёрнутой (аль-Исра, 13; цитата приведена в разделе об аманате), читается вне энтропийного распада.»
 - https://ikhlasulov.github.io/predely/articles/66-amanat-i-otsutstvie-posrednika.html#p4-s2 — «Аманат есть бремя свободы воли и личной ответственности, и он предложен небесам, земле и горам.»
 - https://ikhlasulov.github.io/predely/articles/67-yadro-religii-interpretatsionnaya-sreda-i-prakticheskiy-uroven.html#p9-s2 — «Термины фитра, акль, аманат и кат'и взяты из Писания и усуля, а новшеством является придание элементу среды статуса ядра.»
 - https://ikhlasulov.github.io/predely/articles/68-model-manipulyativnogo-kontrolya.html#p1-s1 — «Изъятие аманата у его носителя есть угроза, названная в предыдущем разделе.»

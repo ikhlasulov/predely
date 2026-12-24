@@ -1150,6 +1150,11 @@
   },
   {
    "from": "https://ikhlasulov.github.io/predely/articles/15-ekonomiya-osnovaniya-tonkaya-nastroyka-i-prostota-istochnika.html",
+   "to": "https://ikhlasulov.github.io/predely/articles/18-strela-vremeni-i-proishozhdenie-informatsii.html",
+   "kind": "xref"
+  },
+  {
+   "from": "https://ikhlasulov.github.io/predely/articles/15-ekonomiya-osnovaniya-tonkaya-nastroyka-i-prostota-istochnika.html",
    "to": "https://ikhlasulov.github.io/predely/articles/37-kalam-argument-i-printsip-dostatochnogo-osnovaniya.html",
    "kind": "xref"
   },
@@ -1165,6 +1170,11 @@
   },
   {
    "from": "https://ikhlasulov.github.io/predely/articles/16-veroyatnostnaya-distsiplina-tonkoy-nastroyki-i-sravnenie-obyasneniy.html",
+   "to": "https://ikhlasulov.github.io/predely/articles/15-ekonomiya-osnovaniya-tonkaya-nastroyka-i-prostota-istochnika.html",
+   "kind": "xref"
+  },
+  {
+   "from": "https://ikhlasulov.github.io/predely/articles/18-strela-vremeni-i-proishozhdenie-informatsii.html",
    "to": "https://ikhlasulov.github.io/predely/articles/15-ekonomiya-osnovaniya-tonkaya-nastroyka-i-prostota-istochnika.html",
    "kind": "xref"
   },
@@ -1295,11 +1305,26 @@
   },
   {
    "from": "https://ikhlasulov.github.io/predely/articles/18-strela-vremeni-i-proishozhdenie-informatsii.html",
+   "to": "https://ikhlasulov.github.io/predely/articles/15-ekonomiya-osnovaniya-tonkaya-nastroyka-i-prostota-istochnika.html",
+   "kind": "xref"
+  },
+  {
+   "from": "https://ikhlasulov.github.io/predely/articles/18-strela-vremeni-i-proishozhdenie-informatsii.html",
    "to": "https://ikhlasulov.github.io/predely/articles/19-teorema-borde-guta-vilenkina-i-modeli-beznachala.html",
    "kind": "xref"
   },
   {
+   "from": "https://ikhlasulov.github.io/predely/articles/18-strela-vremeni-i-proishozhdenie-informatsii.html",
+   "to": "https://ikhlasulov.github.io/predely/articles/23-triangulyatsiya-i-profil-istochnika.html",
+   "kind": "xref"
+  },
+  {
    "from": "https://ikhlasulov.github.io/predely/articles/01-metod-i-terminy.html",
+   "to": "https://ikhlasulov.github.io/predely/articles/18-strela-vremeni-i-proishozhdenie-informatsii.html",
+   "kind": "xref"
+  },
+  {
+   "from": "https://ikhlasulov.github.io/predely/articles/15-ekonomiya-osnovaniya-tonkaya-nastroyka-i-prostota-istochnika.html",
    "to": "https://ikhlasulov.github.io/predely/articles/18-strela-vremeni-i-proishozhdenie-informatsii.html",
    "kind": "xref"
   },
@@ -1475,6 +1500,11 @@
   },
   {
    "from": "https://ikhlasulov.github.io/predely/articles/12-granitsy-bogoslovskogo-ispolzovaniya-teorem-o-nepolnote.html",
+   "to": "https://ikhlasulov.github.io/predely/articles/23-triangulyatsiya-i-profil-istochnika.html",
+   "kind": "xref"
+  },
+  {
+   "from": "https://ikhlasulov.github.io/predely/articles/18-strela-vremeni-i-proishozhdenie-informatsii.html",
    "to": "https://ikhlasulov.github.io/predely/articles/23-triangulyatsiya-i-profil-istochnika.html",
    "kind": "xref"
   },
@@ -2019,6 +2049,11 @@
    "kind": "term"
   },
   {
+   "from": "https://ikhlasulov.github.io/predely/articles/39-ontologicheskoe-dokazatelstvo-gedelya.html",
+   "to": "https://ikhlasulov.github.io/predely/articles/48-vera-kak-akt-svobody-voli.html",
+   "kind": "xref"
+  },
+  {
    "from": "https://ikhlasulov.github.io/predely/articles/66-amanat-i-otsutstvie-posrednika.html",
    "to": "https://ikhlasulov.github.io/predely/articles/39-ontologicheskoe-dokazatelstvo-gedelya.html",
    "kind": "xref"
@@ -2345,6 +2380,11 @@
   },
   {
    "from": "https://ikhlasulov.github.io/predely/articles/08-vtoraya-teorema-o-nepolnote.html",
+   "to": "https://ikhlasulov.github.io/predely/articles/48-vera-kak-akt-svobody-voli.html",
+   "kind": "xref"
+  },
+  {
+   "from": "https://ikhlasulov.github.io/predely/articles/39-ontologicheskoe-dokazatelstvo-gedelya.html",
    "to": "https://ikhlasulov.github.io/predely/articles/48-vera-kak-akt-svobody-voli.html",
    "kind": "xref"
   },
@@ -2704,6 +2744,11 @@
    "kind": "xref"
   },
   {
+   "from": "https://ikhlasulov.github.io/predely/articles/61-eliminatsionnyy-analiz-mirovozzrencheskih-sistem.html",
+   "to": "https://ikhlasulov.github.io/predely/articles/65-pervichnoe-osnovanie-i-zamykanie-kruga-obosnovaniya.html",
+   "kind": "xref"
+  },
+  {
    "from": "https://ikhlasulov.github.io/predely/articles/11-teologicheskoe-soderzhanie-teorem-o-nepolnote.html",
    "to": "https://ikhlasulov.github.io/predely/articles/61-eliminatsionnyy-analiz-mirovozzrencheskih-sistem.html",
    "kind": "xref"
@@ -2925,6 +2970,11 @@
   },
   {
    "from": "https://ikhlasulov.github.io/predely/articles/53-vneshnee-otkrovenie-i-koran-kak-transtsendentnaya-kommunikatsiya.html",
+   "to": "https://ikhlasulov.github.io/predely/articles/65-pervichnoe-osnovanie-i-zamykanie-kruga-obosnovaniya.html",
+   "kind": "xref"
+  },
+  {
+   "from": "https://ikhlasulov.github.io/predely/articles/61-eliminatsionnyy-analiz-mirovozzrencheskih-sistem.html",
    "to": "https://ikhlasulov.github.io/predely/articles/65-pervichnoe-osnovanie-i-zamykanie-kruga-obosnovaniya.html",
    "kind": "xref"
   },
@@ -3630,17 +3680,22 @@
   },
   {
    "from": "https://ikhlasulov.github.io/predely/terms/istochnik.html",
-   "to": "https://ikhlasulov.github.io/predely/terms/nastroyka.html",
-   "kind": "related"
-  },
-  {
-   "from": "https://ikhlasulov.github.io/predely/terms/istochnik.html",
    "to": "https://ikhlasulov.github.io/predely/terms/profil-istochnika.html",
    "kind": "related"
   },
   {
    "from": "https://ikhlasulov.github.io/predely/terms/istochnik.html",
+   "to": "https://ikhlasulov.github.io/predely/terms/nastroyka.html",
+   "kind": "related"
+  },
+  {
+   "from": "https://ikhlasulov.github.io/predely/terms/istochnik.html",
    "to": "https://ikhlasulov.github.io/predely/terms/sintaksis.html",
+   "kind": "related"
+  },
+  {
+   "from": "https://ikhlasulov.github.io/predely/terms/istochnik.html",
+   "to": "https://ikhlasulov.github.io/predely/terms/strela-vremeni.html",
    "kind": "related"
   },
   {
@@ -3651,11 +3706,6 @@
   {
    "from": "https://ikhlasulov.github.io/predely/terms/istochnik.html",
    "to": "https://ikhlasulov.github.io/predely/terms/mera.html",
-   "kind": "related"
-  },
-  {
-   "from": "https://ikhlasulov.github.io/predely/terms/istochnik.html",
-   "to": "https://ikhlasulov.github.io/predely/terms/strela-vremeni.html",
    "kind": "related"
   },
   {
@@ -3735,12 +3785,12 @@
   },
   {
    "from": "https://ikhlasulov.github.io/predely/terms/mera.html",
-   "to": "https://ikhlasulov.github.io/predely/terms/immanentnoe-i-transtsendentnoe.html",
+   "to": "https://ikhlasulov.github.io/predely/terms/strela-vremeni.html",
    "kind": "related"
   },
   {
    "from": "https://ikhlasulov.github.io/predely/terms/mera.html",
-   "to": "https://ikhlasulov.github.io/predely/terms/strela-vremeni.html",
+   "to": "https://ikhlasulov.github.io/predely/terms/immanentnoe-i-transtsendentnoe.html",
    "kind": "related"
   },
   {
@@ -3775,7 +3825,7 @@
   },
   {
    "from": "https://ikhlasulov.github.io/predely/terms/nastroyka.html",
-   "to": "https://ikhlasulov.github.io/predely/terms/immanentnoe-i-transtsendentnoe.html",
+   "to": "https://ikhlasulov.github.io/predely/terms/strela-vremeni.html",
    "kind": "related"
   },
   {
@@ -3795,17 +3845,17 @@
   },
   {
    "from": "https://ikhlasulov.github.io/predely/terms/pervichnoe-osnovanie.html",
+   "to": "https://ikhlasulov.github.io/predely/terms/strela-vremeni.html",
+   "kind": "related"
+  },
+  {
+   "from": "https://ikhlasulov.github.io/predely/terms/pervichnoe-osnovanie.html",
    "to": "https://ikhlasulov.github.io/predely/terms/znamenie.html",
    "kind": "related"
   },
   {
    "from": "https://ikhlasulov.github.io/predely/terms/pervichnoe-osnovanie.html",
    "to": "https://ikhlasulov.github.io/predely/terms/immanentnoe-i-transtsendentnoe.html",
-   "kind": "related"
-  },
-  {
-   "from": "https://ikhlasulov.github.io/predely/terms/pervichnoe-osnovanie.html",
-   "to": "https://ikhlasulov.github.io/predely/terms/istochnik.html",
    "kind": "related"
   },
   {
@@ -3830,12 +3880,12 @@
   },
   {
    "from": "https://ikhlasulov.github.io/predely/terms/profil-istochnika.html",
-   "to": "https://ikhlasulov.github.io/predely/terms/immanentnoe-i-transtsendentnoe.html",
+   "to": "https://ikhlasulov.github.io/predely/terms/mera.html",
    "kind": "related"
   },
   {
    "from": "https://ikhlasulov.github.io/predely/terms/profil-istochnika.html",
-   "to": "https://ikhlasulov.github.io/predely/terms/mera.html",
+   "to": "https://ikhlasulov.github.io/predely/terms/sintaksis.html",
    "kind": "related"
   },
   {
@@ -4000,12 +4050,12 @@
   },
   {
    "from": "https://ikhlasulov.github.io/predely/terms/slabyy-printsip-dostatochnogo-osnovaniya.html",
-   "to": "https://ikhlasulov.github.io/predely/terms/asimmetriya-proveryaemosti.html",
+   "to": "https://ikhlasulov.github.io/predely/terms/strela-vremeni.html",
    "kind": "related"
   },
   {
    "from": "https://ikhlasulov.github.io/predely/terms/slabyy-printsip-dostatochnogo-osnovaniya.html",
-   "to": "https://ikhlasulov.github.io/predely/terms/vera.html",
+   "to": "https://ikhlasulov.github.io/predely/terms/asimmetriya-proveryaemosti.html",
    "kind": "related"
   },
   {
@@ -4035,22 +4085,12 @@
   },
   {
    "from": "https://ikhlasulov.github.io/predely/terms/slozhnost.html",
-   "to": "https://ikhlasulov.github.io/predely/terms/znamenie.html",
+   "to": "https://ikhlasulov.github.io/predely/terms/strela-vremeni.html",
    "kind": "related"
   },
   {
    "from": "https://ikhlasulov.github.io/predely/terms/strela-vremeni.html",
    "to": "https://ikhlasulov.github.io/predely/terms/mera.html",
-   "kind": "related"
-  },
-  {
-   "from": "https://ikhlasulov.github.io/predely/terms/strela-vremeni.html",
-   "to": "https://ikhlasulov.github.io/predely/terms/vera.html",
-   "kind": "related"
-  },
-  {
-   "from": "https://ikhlasulov.github.io/predely/terms/strela-vremeni.html",
-   "to": "https://ikhlasulov.github.io/predely/terms/immanentnoe-i-transtsendentnoe.html",
    "kind": "related"
   },
   {
@@ -4065,7 +4105,17 @@
   },
   {
    "from": "https://ikhlasulov.github.io/predely/terms/strela-vremeni.html",
-   "to": "https://ikhlasulov.github.io/predely/terms/znamenie.html",
+   "to": "https://ikhlasulov.github.io/predely/terms/vera.html",
+   "kind": "related"
+  },
+  {
+   "from": "https://ikhlasulov.github.io/predely/terms/strela-vremeni.html",
+   "to": "https://ikhlasulov.github.io/predely/terms/immanentnoe-i-transtsendentnoe.html",
+   "kind": "related"
+  },
+  {
+   "from": "https://ikhlasulov.github.io/predely/terms/strela-vremeni.html",
+   "to": "https://ikhlasulov.github.io/predely/terms/sintaksis.html",
    "kind": "related"
   },
   {
@@ -4185,11 +4235,6 @@
   },
   {
    "from": "https://ikhlasulov.github.io/predely/terms/triangulyatsiya.html",
-   "to": "https://ikhlasulov.github.io/predely/terms/immanentnoe-i-transtsendentnoe.html",
-   "kind": "related"
-  },
-  {
-   "from": "https://ikhlasulov.github.io/predely/terms/triangulyatsiya.html",
    "to": "https://ikhlasulov.github.io/predely/terms/istochnik.html",
    "kind": "related"
   },
@@ -4201,6 +4246,11 @@
   {
    "from": "https://ikhlasulov.github.io/predely/terms/triangulyatsiya.html",
    "to": "https://ikhlasulov.github.io/predely/terms/profil-istochnika.html",
+   "kind": "related"
+  },
+  {
+   "from": "https://ikhlasulov.github.io/predely/terms/triangulyatsiya.html",
+   "to": "https://ikhlasulov.github.io/predely/terms/sintaksis.html",
    "kind": "related"
   },
   {

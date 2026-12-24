@@ -9,7 +9,7 @@
   "book_date": "24 декабря 2026 г.",
   "license": "CC BY-NC-ND 4.0",
   "license_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/deed.ru",
-  "doi": "https://doi.org/10.5281/zenodo.25578236",
+  "doi": "https://doi.org/10.5281/zenodo.25596821",
   "site_url": "https://ikhlasulov.github.io/predely/",
   "pdf_url": "https://ikhlasulov.github.io/predely/predely-obosnovaniya.pdf",
   "generated": "24.12.2026",
@@ -17,7 +17,7 @@
    "articles": 76,
    "terms": 39,
    "pages": 13,
-   "theses": 3376,
+   "theses": 3382,
    "quotes": 96,
    "bibliography": 425
   },
@@ -188,7 +188,7 @@
     "Метод",
     "Эпистемология"
    ],
-   "volume": "994 слов",
+   "volume": "1 007 слов",
    "theses": 58,
    "quotes": "2",
    "sources": "0",
@@ -371,7 +371,7 @@
     "Логика",
     "Математика"
    ],
-   "volume": "682 слов",
+   "volume": "684 слов",
    "theses": 70,
    "quotes": "0",
    "sources": "5",
@@ -420,7 +420,7 @@
     "Математика",
     "Энтропия и информация"
    ],
-   "volume": "441 слов",
+   "volume": "445 слов",
    "theses": 38,
    "quotes": "0",
    "sources": "6",
@@ -475,7 +475,7 @@
     "Богословие",
     "Аргументы о Боге"
    ],
-   "volume": "1 466 слов",
+   "volume": "1 469 слов",
    "theses": 94,
    "quotes": "3",
    "sources": "3",
@@ -576,7 +576,7 @@
     "Эпистемология",
     "Аргументы о Боге"
    ],
-   "volume": "731 слов",
+   "volume": "730 слов",
    "theses": 38,
    "quotes": "3",
    "sources": "4",
@@ -608,19 +608,21 @@
     "Тонкая настройка",
     "Богословие"
    ],
-   "volume": "1 801 слов",
+   "volume": "1 803 слов",
    "theses": 115,
    "quotes": "1",
    "sources": "19",
    "summary": "Раздел 15. Экономия основания, тонкая настройка и простота Источника. Отсутствие принуждающего вывода не лишает сопоставление объяснений критерия, потому что конкурирующие модели мироустройства сравниваются по вводимым сущностям.",
    "xrefs": [
     "https://ikhlasulov.github.io/predely/articles/16-veroyatnostnaya-distsiplina-tonkoy-nastroyki-i-sravnenie-obyasneniy.html",
+    "https://ikhlasulov.github.io/predely/articles/18-strela-vremeni-i-proishozhdenie-informatsii.html",
     "https://ikhlasulov.github.io/predely/articles/37-kalam-argument-i-printsip-dostatochnogo-osnovaniya.html",
     "https://ikhlasulov.github.io/predely/articles/65-pervichnoe-osnovanie-i-zamykanie-kruga-obosnovaniya.html"
    ],
    "backrefs": [
     "https://ikhlasulov.github.io/predely/articles/01-metod-i-terminy.html",
     "https://ikhlasulov.github.io/predely/articles/16-veroyatnostnaya-distsiplina-tonkoy-nastroyki-i-sravnenie-obyasneniy.html",
+    "https://ikhlasulov.github.io/predely/articles/18-strela-vremeni-i-proishozhdenie-informatsii.html",
     "https://ikhlasulov.github.io/predely/articles/20-kvantovaya-kosmologiya-vozniknovenie-iz-nichego-i-chernye-dyry.html",
     "https://ikhlasulov.github.io/predely/articles/23-triangulyatsiya-i-profil-istochnika.html",
     "https://ikhlasulov.github.io/predely/articles/35-epistemologiya-materializma.html",
@@ -652,7 +654,7 @@
     "Космология",
     "Тонкая настройка"
    ],
-   "volume": "447 слов",
+   "volume": "448 слов",
    "theses": 28,
    "quotes": "0",
    "sources": "7",
@@ -680,7 +682,7 @@
     "Космология",
     "Тонкая настройка"
    ],
-   "volume": "458 слов",
+   "volume": "457 слов",
    "theses": 29,
    "quotes": "0",
    "sources": "13",
@@ -710,16 +712,19 @@
     "Энтропия и информация",
     "Физика"
    ],
-   "volume": "1 498 слов",
+   "volume": "1 504 слов",
    "theses": 92,
    "quotes": "2",
    "sources": "15",
    "summary": "Раздел 18. Стрела времени и происхождение информации. Второе начало термодинамики устанавливает направление всякого макроскопического процесса, поскольку в изолированной системе энтропия не убывает и эволюция необр",
    "xrefs": [
-    "https://ikhlasulov.github.io/predely/articles/19-teorema-borde-guta-vilenkina-i-modeli-beznachala.html"
+    "https://ikhlasulov.github.io/predely/articles/15-ekonomiya-osnovaniya-tonkaya-nastroyka-i-prostota-istochnika.html",
+    "https://ikhlasulov.github.io/predely/articles/19-teorema-borde-guta-vilenkina-i-modeli-beznachala.html",
+    "https://ikhlasulov.github.io/predely/articles/23-triangulyatsiya-i-profil-istochnika.html"
    ],
    "backrefs": [
     "https://ikhlasulov.github.io/predely/articles/01-metod-i-terminy.html",
+    "https://ikhlasulov.github.io/predely/articles/15-ekonomiya-osnovaniya-tonkaya-nastroyka-i-prostota-istochnika.html",
     "https://ikhlasulov.github.io/predely/articles/17-mera-landshaft-i-tsena-multivselennoy.html",
     "https://ikhlasulov.github.io/predely/articles/35-epistemologiya-materializma.html",
     "https://ikhlasulov.github.io/predely/articles/41-zlo-predopredelenie-i-vremya.html",
@@ -861,7 +866,7 @@
     "Аргументы о Боге",
     "Метод"
    ],
-   "volume": "1 118 слов",
+   "volume": "1 119 слов",
    "theses": 67,
    "quotes": "1",
    "sources": "3",
@@ -874,6 +879,7 @@
    "backrefs": [
     "https://ikhlasulov.github.io/predely/articles/01-metod-i-terminy.html",
     "https://ikhlasulov.github.io/predely/articles/12-granitsy-bogoslovskogo-ispolzovaniya-teorem-o-nepolnote.html",
+    "https://ikhlasulov.github.io/predely/articles/18-strela-vremeni-i-proishozhdenie-informatsii.html",
     "https://ikhlasulov.github.io/predely/articles/31-smert-voskresenie-i-tozhdestvo-lichnosti.html",
     "https://ikhlasulov.github.io/predely/articles/38-moralnyy-argument-i-osnovanie-dolga.html",
     "https://ikhlasulov.github.io/predely/articles/42-atributy-boga.html",
@@ -990,7 +996,7 @@
    "theses": 22,
    "quotes": "0",
    "sources": "8",
-   "summary": "Раздел 27. Критика «разумного замысла». Программа «разумного замысла» строит вывод на пробеле. Несократимо сложной Бихе [66] называет систему, которая теряет функцию при удалении части. Отсюда делаетс",
+   "summary": "Раздел 27. Критика «разумного замысла». Программа «разумного замысла» строит вывод на пробеле. Несократимо сложной Бихи [66] называет систему, которая теряет функцию при удалении части. Отсюда делаетс",
    "xrefs": [],
    "backrefs": [],
    "terms": [
@@ -1011,10 +1017,10 @@
     "Эволюция",
     "Богословие"
    ],
-   "volume": "815 слов",
+   "volume": "829 слов",
    "theses": 40,
    "quotes": "4",
-   "sources": "0",
+   "sources": "1",
    "summary": "Раздел 28. Эволюция и Адам. Соотношение Писания и биологии о человеке регулируется различением кат'и и занни. Кат'и называются однозначные места текста, которые не устраняются переводом, а",
    "xrefs": [],
    "backrefs": [
@@ -1037,11 +1043,11 @@
     "Эволюция",
     "Религиоведение"
    ],
-   "volume": "395 слов",
+   "volume": "410 слов",
    "theses": 24,
    "quotes": "0",
    "sources": "16",
-   "summary": "Раздел 29. Эволюция морали и религии. Способность и норма различаются. Эволюционное объяснение адресовано способности к моральному суждению, а не норме. Генетическая редукция выводит истинность убеж",
+   "summary": "Раздел 29. Эволюция морали и религии. Способность и норма различаются. Эволюционное объяснение описывает способность к моральному суждению и не объясняет норму; как объяснение морали оно ложно. Гене",
    "xrefs": [
     "https://ikhlasulov.github.io/predely/articles/34-neyroteologiya-i-kognitivnaya-nauka-religii.html"
    ],
@@ -1150,7 +1156,7 @@
     "Свобода воли",
     "Богословие"
    ],
-   "volume": "729 слов",
+   "volume": "731 слов",
    "theses": 31,
    "quotes": "2",
    "sources": "5",
@@ -1351,12 +1357,14 @@
     "Логика",
     "Аргументы о Боге"
    ],
-   "volume": "793 слов",
+   "volume": "798 слов",
    "theses": 49,
    "quotes": "0",
    "sources": "7",
    "summary": "Раздел 39. Онтологическое доказательство Гёделя. Установленное отсутствие механического доказательства трансцендентной истины проверяется одним из известных строгих построений этого типа, а именно онтологическ",
-   "xrefs": [],
+   "xrefs": [
+    "https://ikhlasulov.github.io/predely/articles/48-vera-kak-akt-svobody-voli.html"
+   ],
    "backrefs": [
     "https://ikhlasulov.github.io/predely/articles/66-amanat-i-otsutstvie-posrednika.html"
    ],
@@ -1413,7 +1421,7 @@
     "Богословие",
     "Аргументы о Боге"
    ],
-   "volume": "1 166 слов",
+   "volume": "1 160 слов",
    "theses": 68,
    "quotes": "4",
    "sources": "2",
@@ -1448,7 +1456,7 @@
     "Богословие",
     "Аргументы о Боге"
    ],
-   "volume": "476 слов",
+   "volume": "471 слов",
    "theses": 28,
    "quotes": "1",
    "sources": "3",
@@ -1569,7 +1577,7 @@
     "Богословие",
     "Аргументы о Боге"
    ],
-   "volume": "534 слов",
+   "volume": "536 слов",
    "theses": 30,
    "quotes": "2",
    "sources": "9",
@@ -1628,8 +1636,8 @@
     "Свобода воли",
     "Богословие"
    ],
-   "volume": "479 слов",
-   "theses": 22,
+   "volume": "635 слов",
+   "theses": 29,
    "quotes": "2",
    "sources": "2",
    "summary": "Раздел 48. Вера как акт свободы воли. Бог установил веру как акт свободы воли и единственный логически возможный модус взаимодействия с гёделевски неполной системой, и состав веры определён этим наз",
@@ -1637,6 +1645,7 @@
    "backrefs": [
     "https://ikhlasulov.github.io/predely/articles/01-metod-i-terminy.html",
     "https://ikhlasulov.github.io/predely/articles/08-vtoraya-teorema-o-nepolnote.html",
+    "https://ikhlasulov.github.io/predely/articles/39-ontologicheskoe-dokazatelstvo-gedelya.html",
     "https://ikhlasulov.github.io/predely/articles/40-skrytost-boga-fitra-i-al-fatra.html",
     "https://ikhlasulov.github.io/predely/articles/41-zlo-predopredelenie-i-vremya.html",
     "https://ikhlasulov.github.io/predely/articles/53-vneshnee-otkrovenie-i-koran-kak-transtsendentnaya-kommunikatsiya.html",
@@ -1662,7 +1671,7 @@
     "Эпистемология",
     "Вера"
    ],
-   "volume": "523 слов",
+   "volume": "522 слов",
    "theses": 30,
    "quotes": "1",
    "sources": "11",
@@ -1777,8 +1786,8 @@
     "Коран",
     "Богословие"
    ],
-   "volume": "808 слов",
-   "theses": 64,
+   "volume": "822 слов",
+   "theses": 60,
    "quotes": "3",
    "sources": "0",
    "summary": "Раздел 53. Внешнее откровение и Коран как трансцендентная коммуникация. Преодоление предела неполноты осуществимо лишь извне. Бог дал человечеству Коран. Коран не является продуктом замкнутой системы. Это внешнее откровение, исходящ",
@@ -1811,7 +1820,7 @@
     "Коран",
     "Текстология"
    ],
-   "volume": "492 слов",
+   "volume": "497 слов",
    "theses": 44,
    "quotes": "0",
    "sources": "6",
@@ -1835,8 +1844,8 @@
     "Коран",
     "Текстология"
    ],
-   "volume": "474 слов",
-   "theses": 39,
+   "volume": "480 слов",
+   "theses": 40,
    "quotes": "0",
    "sources": "6",
    "summary": "Раздел 55. Коран в позднеантичном контексте и исторический Мухаммад. Школа контекста читает Писание продуктом позднеантичной среды. Вансбро возвёл его к вековой компоновке в сектантских кругах, а сиру объявил производной от Писан",
@@ -1894,8 +1903,8 @@
     "Текстология",
     "Богословие"
    ],
-   "volume": "659 слов",
-   "theses": 37,
+   "volume": "666 слов",
+   "theses": 38,
    "quotes": "1",
    "sources": "6",
    "summary": "Раздел 57. Тахриф, распятие и спор о сотворённости Корана. Тахрифом называется учение об искажении прежних Писаний, заявленное Кораном. Корень х-р-ф во всех употреблениях связан со словами, и текст говорит о тех, кто «с",
@@ -1921,11 +1930,11 @@
     "Откровение",
     "Наука и религия"
    ],
-   "volume": "559 слов",
+   "volume": "573 слов",
    "theses": 33,
    "quotes": "0",
    "sources": "14",
-   "summary": "Раздел 58. Методология сопоставления Писания и наблюдения. Сопоставление Писания с наблюдением ведётся в четырёх отношениях. Текущая научная картина не назначает смысл текста, и факт не отменяется текстом. Первое отноше",
+   "summary": "Раздел 58. Методология сопоставления Писания и наблюдения. Сопоставление Писания с наблюдением ведётся в двух отношениях. Текущая научная картина не назначает смысл текста, и текст не подчиняется теории. Первое отношени",
    "xrefs": [
     "https://ikhlasulov.github.io/predely/articles/28-evolyutsiya-i-adam.html"
    ],
@@ -1974,7 +1983,7 @@
     "Хадисы",
     "Текстология"
    ],
-   "volume": "484 слов",
+   "volume": "494 слов",
    "theses": 29,
    "quotes": "0",
    "sources": "6",
@@ -2001,11 +2010,11 @@
     "Богословие",
     "Религиоведение"
    ],
-   "volume": "3 446 слов",
-   "theses": 205,
+   "volume": "3 459 слов",
+   "theses": 204,
    "quotes": "6",
    "sources": "7",
-   "summary": "Раздел 61. Элиминационный анализ мировоззренческих систем. Профиль Источника, установленный триангуляцией, и требование откровения, установленное предыдущим разделом, задают фильтр мировоззренческих систем, которые прет",
+   "summary": "Раздел 61. Элиминационный анализ мировоззренческих систем. Профиль Источника, установленный триангуляцией, и требование откровения, установленное разделом о внешнем откровении, задают фильтр мировоззренческих систем, ко",
    "xrefs": [
     "https://ikhlasulov.github.io/predely/articles/15-ekonomiya-osnovaniya-tonkaya-nastroyka-i-prostota-istochnika.html",
     "https://ikhlasulov.github.io/predely/articles/18-strela-vremeni-i-proishozhdenie-informatsii.html",
@@ -2013,7 +2022,8 @@
     "https://ikhlasulov.github.io/predely/articles/37-kalam-argument-i-printsip-dostatochnogo-osnovaniya.html",
     "https://ikhlasulov.github.io/predely/articles/53-vneshnee-otkrovenie-i-koran-kak-transtsendentnaya-kommunikatsiya.html",
     "https://ikhlasulov.github.io/predely/articles/56-predskazaniya-ummi-i-kriterii-proroka.html",
-    "https://ikhlasulov.github.io/predely/articles/63-traditsii-vostoka-i-novye-dvizheniya.html"
+    "https://ikhlasulov.github.io/predely/articles/63-traditsii-vostoka-i-novye-dvizheniya.html",
+    "https://ikhlasulov.github.io/predely/articles/65-pervichnoe-osnovanie-i-zamykanie-kruga-obosnovaniya.html"
    ],
    "backrefs": [
     "https://ikhlasulov.github.io/predely/articles/11-teologicheskoe-soderzhanie-teorem-o-nepolnote.html",
@@ -2082,7 +2092,7 @@
     "Религиоведение",
     "Богословие"
    ],
-   "volume": "540 слов",
+   "volume": "546 слов",
    "theses": 31,
    "quotes": "0",
    "sources": "12",
@@ -2112,7 +2122,7 @@
     "Эпистемология",
     "Метод"
    ],
-   "volume": "419 слов",
+   "volume": "426 слов",
    "theses": 22,
    "quotes": "0",
    "sources": "5",
@@ -2155,7 +2165,8 @@
     "https://ikhlasulov.github.io/predely/articles/36-immanentnaya-garmoniya-i-kosmicheskaya-religioznost-eynshteyna.html",
     "https://ikhlasulov.github.io/predely/articles/42-atributy-boga.html",
     "https://ikhlasulov.github.io/predely/articles/49-struktura-obosnovaniya-i-etika-ubezhdeniya.html",
-    "https://ikhlasulov.github.io/predely/articles/53-vneshnee-otkrovenie-i-koran-kak-transtsendentnaya-kommunikatsiya.html"
+    "https://ikhlasulov.github.io/predely/articles/53-vneshnee-otkrovenie-i-koran-kak-transtsendentnaya-kommunikatsiya.html",
+    "https://ikhlasulov.github.io/predely/articles/61-eliminatsionnyy-analiz-mirovozzrencheskih-sistem.html"
    ],
    "terms": [
     "https://ikhlasulov.github.io/predely/terms/vera.html",
@@ -2212,8 +2223,8 @@
     "Религиоведение",
     "Богословие"
    ],
-   "volume": "1 455 слов",
-   "theses": 59,
+   "volume": "1 471 слов",
+   "theses": 60,
    "quotes": "3",
    "sources": "2",
    "summary": "Раздел 67. Ядро религии, интерпретационная среда и практический уровень. Право читающего проверять предполагает различение того, что проверке подлежит и что не подлежит. Соотношение между откровением, научной традицией и практической",
@@ -2277,7 +2288,7 @@
     "Религиоведение",
     "Богословие"
    ],
-   "volume": "494 слов",
+   "volume": "510 слов",
    "theses": 28,
    "quotes": "1",
    "sources": "6",
@@ -2334,11 +2345,11 @@
     "Социология религии",
     "Религиоведение"
    ],
-   "volume": "512 слов",
-   "theses": 33,
+   "volume": "542 слов",
+   "theses": 34,
    "quotes": "0",
    "sources": "13",
-   "summary": "Раздел 71. Социология религии, секуляризация и новый атеизм. Социология религии входит в работу по правилу двух регистров. Функция религии документирована, а её референт принадлежит иному регистру. Поэтому формула «функци",
+   "summary": "Раздел 71. Социология религии, секуляризация и новый атеизм. Социология религии входит в работу как описание носителя, а не как судья истины. Функция религии документирована, но референт не подлежит её компетенции и не мо",
    "xrefs": [
     "https://ikhlasulov.github.io/predely/articles/35-epistemologiya-materializma.html"
    ],
@@ -2363,11 +2374,11 @@
     "Психология религии",
     "Религиоведение"
    ],
-   "volume": "510 слов",
+   "volume": "530 слов",
    "theses": 34,
    "quotes": "0",
    "sources": "11",
-   "summary": "Раздел 72. Психология религии, радикализация и психическое здоровье. Психология религии описывает несущего, а не Носимого. Корреляты религиозной вовлечённости с благополучием документированы метааналитически [215]. Корреляции с м",
+   "summary": "Раздел 72. Психология религии, радикализация и психическое здоровье. Психология религии описывает несущего, а не Носимого, и её данные не имеют власти над истиной религии. Корреляты религиозной вовлечённости с благополучием докум",
    "xrefs": [
     "https://ikhlasulov.github.io/predely/articles/59-moralnye-vozrazheniya-i-praktika.html",
     "https://ikhlasulov.github.io/predely/articles/68-model-manipulyativnogo-kontrolya.html"
@@ -2390,7 +2401,7 @@
     "Наука и религия",
     "Религиоведение"
    ],
-   "volume": "556 слов",
+   "volume": "600 слов",
    "theses": 38,
    "quotes": "0",
    "sources": "14",
@@ -2425,7 +2436,7 @@
     "Богословие",
     "Аргументы о Боге"
    ],
-   "volume": "385 слов",
+   "volume": "391 слов",
    "theses": 25,
    "quotes": "0",
    "sources": "2",
@@ -2448,7 +2459,7 @@
    "categories": [
     "Богословие"
    ],
-   "volume": "752 слов",
+   "volume": "753 слов",
    "theses": 46,
    "quotes": "1",
    "sources": "4",
@@ -2478,7 +2489,7 @@
     "Богословие",
     "Метод"
    ],
-   "volume": "341 слов",
+   "volume": "348 слов",
    "theses": 9,
    "quotes": "3",
    "sources": "0",
@@ -2559,7 +2570,7 @@
     {
      "url": "https://ikhlasulov.github.io/predely/articles/61-eliminatsionnyy-analiz-mirovozzrencheskih-sistem.html#p23-s3",
      "article": "Элиминационный анализ мировоззренческих систем",
-     "excerpt": "«Произведено существо, устроенное фитрой и аклем и вопросом о смысле обращённое к причине, а сообщение о смысле не дано, и молчание устанавливающего есть самостоятельное положение, материалом не поддержанное.»"
+     "excerpt": "«Произведено существо, устроенное фитрой и аклем, вопросом о смысле обращённое к причине, а сообщение о смысле не дано, и молчание устанавливающего есть самостоятельное положение, материалом не поддержанное.»"
     },
     {
      "url": "https://ikhlasulov.github.io/predely/articles/66-amanat-i-otsutstvie-posrednika.html#p5-s3",
@@ -2584,7 +2595,7 @@
     {
      "url": "https://ikhlasulov.github.io/predely/articles/75-sluchay-al-gazali.html#p5-s4",
      "article": "Случай аль-Газали",
-     "excerpt": "«У аль-Газали были фитра, акль, Писание и Сунна, те же орудия, которыми Ибрахим, мир ему, преодолел свою среду без текста и наставника.»"
+     "excerpt": "«У аль-Газали были фитра, акль, Писание и Сунна; фитра и акль — те же орудия, которыми Ибрахим, мир ему, преодолел свою среду без текста и наставника.»"
     }
    ]
   },
@@ -2635,7 +2646,7 @@
     {
      "url": "https://ikhlasulov.github.io/predely/articles/41-zlo-predopredelenie-i-vremya.html#p9-s4",
      "article": "Зло, предопределение и время",
-     "excerpt": "«Книга, выданная развернувшему (аль-Исра, 13; цитата приведена в разделе об аманате), читается вне энтропийного распада.»"
+     "excerpt": "«Книга, выданная развёрнутой (аль-Исра, 13; цитата приведена в разделе об аманате), читается вне энтропийного распада.»"
     },
     {
      "url": "https://ikhlasulov.github.io/predely/articles/66-amanat-i-otsutstvie-posrednika.html#p4-s2",
@@ -2871,7 +2882,7 @@
     {
      "url": "https://ikhlasulov.github.io/predely/articles/21-tsifrovaya-fizika-i-gipoteza-simulyatsii.html#p4-s1",
      "article": "Цифровая физика и гипотеза симуляции",
-     "excerpt": "«Регресс программиста разобран ранее (раздел об элиминационном анализе).»"
+     "excerpt": "«Регресс программиста разобран далее (раздел об элиминационном анализе).»"
     },
     {
      "url": "https://ikhlasulov.github.io/predely/articles/35-epistemologiya-materializma.html#p17-s3",
@@ -2911,7 +2922,7 @@
     {
      "url": "https://ikhlasulov.github.io/predely/articles/63-traditsii-vostoka-i-novye-dvizheniya.html#p6-s1",
      "article": "Традиции Востока и новые движения",
-     "excerpt": "«Ахмадия наследует строке бахаи, разобранной элиминационным анализом, потому что движение принимает Писание, которое называет Мухаммада, мир ему и благословение Аллаха, печатью пророков (аль-Ахзаб, 40, кат'и, без разночтения), и притязает на продолжение пророчества.»"
+     "excerpt": "«Ахмадия наследует строку бахаи, разобранную элиминационным анализом, потому что движение принимает Писание, которое называет Мухаммада, мир ему и благословение Аллаха, печатью пророков (аль-Ахзаб, 40, кат'и, без разночтения), и притязает на продолжение пророчества.»"
     },
     {
      "url": "https://ikhlasulov.github.io/predely/articles/64-asimmetriya-proveryaemosti.html#p1-s1",
@@ -3071,7 +3082,7 @@
      "excerpt": "«Против совместимости выставляют зло (раздел о зле и предопределении), скрытость (раздел о скрытости и фитре) и ад (раздел о проблеме ада).»"
     },
     {
-     "url": "https://ikhlasulov.github.io/predely/articles/48-vera-kak-akt-svobody-voli.html#p4-s4",
+     "url": "https://ikhlasulov.github.io/predely/articles/48-vera-kak-akt-svobody-voli.html#p5-s4",
      "article": "Вера как акт свободы воли",
      "excerpt": "«Предрасположенность к вере названа в Сунне первоначальным устройством человека: «Каждый младенец рождается на „фитре“ (т. е. естество или врождённое чувство ислама), а уже потом родители делают из него иудея, христианина или огнепоклонника» (аль-Бухари, 1385; Муслим, 2658).»"
     },
@@ -3106,14 +3117,14 @@
      "excerpt": "«Если испытание продолжается, несение продолжается на основании, не зависящем от состояния, то есть на Откровении, Сунне, фитре и акле.»"
     },
     {
-     "url": "https://ikhlasulov.github.io/predely/articles/71-sotsiologiya-religii-sekulyarizatsiya-i-novyy-ateizm.html#p1-s5",
+     "url": "https://ikhlasulov.github.io/predely/articles/71-sotsiologiya-religii-sekulyarizatsiya-i-novyy-ateizm.html#p1-s6",
      "article": "Социология религии, секуляризация и новый атеизм",
      "excerpt": "«Такое производство предполагает материал, различённый в фитре прежде всякой социологии.»"
     },
     {
      "url": "https://ikhlasulov.github.io/predely/articles/75-sluchay-al-gazali.html#p5-s4",
      "article": "Случай аль-Газали",
-     "excerpt": "«У аль-Газали были фитра, акль, Писание и Сунна, те же орудия, которыми Ибрахим, мир ему, преодолел свою среду без текста и наставника.»"
+     "excerpt": "«У аль-Газали были фитра, акль, Писание и Сунна; фитра и акль — те же орудия, которыми Ибрахим, мир ему, преодолел свою среду без текста и наставника.»"
     },
     {
      "url": "https://ikhlasulov.github.io/predely/objections.html#list1-34-s1",
@@ -3184,7 +3195,7 @@
     {
      "url": "https://ikhlasulov.github.io/predely/articles/76-itogovoe-polozhenie.html#q1",
      "article": "Итоговое положение",
-     "excerpt": "«Всякая реальность, являющаяся достаточно сложной формальной системой (например, реальность, описываемая математической физикой), содержит границу, изнутри которой Ислам не доказуем и не опровержим: его истина трансцендентна системе, невыводима дедуктивно и неверифицируема эмпирически внутри самой реальности.»"
+     "excerpt": "«Всякая реальность, являющаяся достаточно сложной формальной системой (например, реальность, описываемая математической физикой), содержит границу, изнутри которой Ислам не доказуем и не опровержим: его истина трансцендентна системе, невыводима дедуктивно и не проверяется средствами самой реальности, но засвидетельствована знамениями, сообщением и открытым вызовом.»"
     },
     {
      "url": "https://ikhlasulov.github.io/predely/objections.html#list1-1-s1",
@@ -3414,16 +3425,20 @@
    "source": "https://ikhlasulov.github.io/predely/articles/01-metod-i-terminy.html#list1-16",
    "related": [
     {
-     "title": "Настройка",
-     "url": "https://ikhlasulov.github.io/predely/terms/nastroyka.html"
-    },
-    {
      "title": "Профиль Источника",
      "url": "https://ikhlasulov.github.io/predely/terms/profil-istochnika.html"
     },
     {
+     "title": "Настройка",
+     "url": "https://ikhlasulov.github.io/predely/terms/nastroyka.html"
+    },
+    {
      "title": "Синтаксис",
      "url": "https://ikhlasulov.github.io/predely/terms/sintaksis.html"
+    },
+    {
+     "title": "Стрела времени",
+     "url": "https://ikhlasulov.github.io/predely/terms/strela-vremeni.html"
     },
     {
      "title": "Вера",
@@ -3432,10 +3447,6 @@
     {
      "title": "Мера",
      "url": "https://ikhlasulov.github.io/predely/terms/mera.html"
-    },
-    {
-     "title": "Стрела времени",
-     "url": "https://ikhlasulov.github.io/predely/terms/strela-vremeni.html"
     }
    ],
    "occurrences": [
@@ -3507,7 +3518,7 @@
     {
      "url": "https://ikhlasulov.github.io/predely/articles/61-eliminatsionnyy-analiz-mirovozzrencheskih-sistem.html#p1-s1",
      "article": "Элиминационный анализ мировоззренческих систем",
-     "excerpt": "«Профиль Источника, установленный триангуляцией, и требование откровения, установленное предыдущим разделом, задают фильтр мировоззренческих систем, которые претендуют на изложение отношения Творца к творению.»"
+     "excerpt": "«Профиль Источника, установленный триангуляцией, и требование откровения, установленное разделом о внешнем откровении, задают фильтр мировоззренческих систем, которые претендуют на изложение отношения Творца к творению.»"
     },
     {
      "url": "https://ikhlasulov.github.io/predely/systems.html#p1-s1",
@@ -3622,14 +3633,14 @@
      "excerpt": "«Положения разбора весом кат'и опираются на кат'и-текст и мутаватир-передачу.»"
     },
     {
-     "url": "https://ikhlasulov.github.io/predely/articles/57-tahrif-raspyatie-i-spor-o-sotvorennosti-korana.html#p1-s6",
+     "url": "https://ikhlasulov.github.io/predely/articles/57-tahrif-raspyatie-i-spor-o-sotvorennosti-korana.html#p1-s7",
      "article": "Тахриф, распятие и спор о сотворённости Корана",
      "excerpt": "«Кат'и есть искажение слова и смысла, тотальность отвергнута (5:48), степень порчи — занни.»"
     },
     {
      "url": "https://ikhlasulov.github.io/predely/articles/58-metodologiya-sopostavleniya-pisaniya-i-nablyudeniya.html#p2-s3",
      "article": "Методология сопоставления Писания и наблюдения",
-     "excerpt": "«Видимое расхождение есть ошибка прочтения или притязания наблюдения, а не противоречие Писанию: кат'и-текста и достоверное наблюдение не сталкиваются.»"
+     "excerpt": "«Видимое расхождение есть ошибка прочтения или притязание наблюдения, а не противоречие Писанию: кат'и-текст и достоверное наблюдение не сталкиваются и столкнуться не могут.»"
     },
     {
      "url": "https://ikhlasulov.github.io/predely/articles/59-moralnye-vozrazheniya-i-praktika.html#p1-s1",
@@ -3649,7 +3660,7 @@
     {
      "url": "https://ikhlasulov.github.io/predely/articles/63-traditsii-vostoka-i-novye-dvizheniya.html#p6-s1",
      "article": "Традиции Востока и новые движения",
-     "excerpt": "«Ахмадия наследует строке бахаи, разобранной элиминационным анализом, потому что движение принимает Писание, которое называет Мухаммада, мир ему и благословение Аллаха, печатью пророков (аль-Ахзаб, 40, кат'и, без разночтения), и притязает на продолжение пророчества.»"
+     "excerpt": "«Ахмадия наследует строку бахаи, разобранную элиминационным анализом, потому что движение принимает Писание, которое называет Мухаммада, мир ему и благословение Аллаха, печатью пророков (аль-Ахзаб, 40, кат'и, без разночтения), и притязает на продолжение пророчества.»"
     },
     {
      "url": "https://ikhlasulov.github.io/predely/articles/67-yadro-religii-interpretatsionnaya-sreda-i-prakticheskiy-uroven.html#p6-s4",
@@ -3689,12 +3700,12 @@
      "url": "https://ikhlasulov.github.io/predely/terms/sintaksis.html"
     },
     {
-     "title": "Имманентное и трансцендентное",
-     "url": "https://ikhlasulov.github.io/predely/terms/immanentnoe-i-transtsendentnoe.html"
-    },
-    {
      "title": "Стрела времени",
      "url": "https://ikhlasulov.github.io/predely/terms/strela-vremeni.html"
+    },
+    {
+     "title": "Имманентное и трансцендентное",
+     "url": "https://ikhlasulov.github.io/predely/terms/immanentnoe-i-transtsendentnoe.html"
     },
     {
      "title": "Настройка",
@@ -3913,8 +3924,8 @@
      "url": "https://ikhlasulov.github.io/predely/terms/sintaksis.html"
     },
     {
-     "title": "Имманентное и трансцендентное",
-     "url": "https://ikhlasulov.github.io/predely/terms/immanentnoe-i-transtsendentnoe.html"
+     "title": "Стрела времени",
+     "url": "https://ikhlasulov.github.io/predely/terms/strela-vremeni.html"
     }
    ],
    "occurrences": [
@@ -4051,16 +4062,16 @@
      "url": "https://ikhlasulov.github.io/predely/terms/vera.html"
     },
     {
+     "title": "Стрела времени",
+     "url": "https://ikhlasulov.github.io/predely/terms/strela-vremeni.html"
+    },
+    {
      "title": "Знамение",
      "url": "https://ikhlasulov.github.io/predely/terms/znamenie.html"
     },
     {
      "title": "Имманентное и трансцендентное",
      "url": "https://ikhlasulov.github.io/predely/terms/immanentnoe-i-transtsendentnoe.html"
-    },
-    {
-     "title": "Источник",
-     "url": "https://ikhlasulov.github.io/predely/terms/istochnik.html"
     }
    ],
    "occurrences": [
@@ -4107,7 +4118,7 @@
     {
      "url": "https://ikhlasulov.github.io/predely/articles/61-eliminatsionnyy-analiz-mirovozzrencheskih-sistem.html#p41-s1",
      "article": "Элиминационный анализ мировоззренческих систем",
-     "excerpt": "«Замыкание круга обоснования на первичном основании есть предмет следующего раздела.»"
+     "excerpt": "«Замыкание круга обоснования на первичном основании есть предмет раздела о первичном основании и замыкании круга обоснования.»"
     },
     {
      "url": "https://ikhlasulov.github.io/predely/articles/65-pervichnoe-osnovanie-i-zamykanie-kruga-obosnovaniya.html#p4-s2",
@@ -4146,12 +4157,12 @@
      "url": "https://ikhlasulov.github.io/predely/terms/triangulyatsiya.html"
     },
     {
-     "title": "Имманентное и трансцендентное",
-     "url": "https://ikhlasulov.github.io/predely/terms/immanentnoe-i-transtsendentnoe.html"
-    },
-    {
      "title": "Мера",
      "url": "https://ikhlasulov.github.io/predely/terms/mera.html"
+    },
+    {
+     "title": "Синтаксис",
+     "url": "https://ikhlasulov.github.io/predely/terms/sintaksis.html"
     }
    ],
    "occurrences": [
@@ -4159,6 +4170,11 @@
      "url": "https://ikhlasulov.github.io/predely/articles/01-metod-i-terminy.html#p6-s7",
      "article": "Метод и термины",
      "excerpt": "«Таковы профиль Источника и результат элиминационного анализа.»"
+    },
+    {
+     "url": "https://ikhlasulov.github.io/predely/articles/18-strela-vremeni-i-proishozhdenie-informatsii.html#p17-s7",
+     "article": "Стрела времени и происхождение информации",
+     "excerpt": "«Схождение линий и свойства, общие для указываемой ими причины, образуют раздел о триангуляции и профиле Источника.»"
     },
     {
      "url": "https://ikhlasulov.github.io/predely/articles/23-triangulyatsiya-i-profil-istochnika.html#p4-s6",
@@ -4193,7 +4209,7 @@
     {
      "url": "https://ikhlasulov.github.io/predely/articles/61-eliminatsionnyy-analiz-mirovozzrencheskih-sistem.html#p1-s1",
      "article": "Элиминационный анализ мировоззренческих систем",
-     "excerpt": "«Профиль Источника, установленный триангуляцией, и требование откровения, установленное предыдущим разделом, задают фильтр мировоззренческих систем, которые претендуют на изложение отношения Творца к творению.»"
+     "excerpt": "«Профиль Источника, установленный триангуляцией, и требование откровения, установленное разделом о внешнем откровении, задают фильтр мировоззренческих систем, которые претендуют на изложение отношения Творца к творению.»"
     },
     {
      "url": "https://ikhlasulov.github.io/predely/systems.html#p1-s1",
@@ -4418,7 +4434,7 @@
     {
      "url": "https://ikhlasulov.github.io/predely/articles/73-nauka-i-religiya.html#p1-s6",
      "article": "Наука и религия",
-     "excerpt": "«Пятая модель есть асимметрия чтения и сообщения, в которой наука читает синтаксис творения изнутри системы, а Писание сообщает семантику основания извне системы.»"
+     "excerpt": "«Пятая модель есть иерархия чтения и сообщения, в которой наука читает синтаксис творения изнутри системы под руководством Писания, а Писание сообщает семантику основания извне системы и судит всякое чтение.»"
     },
     {
      "url": "https://ikhlasulov.github.io/predely/objections.html#list1-65-s1",
@@ -4579,7 +4595,7 @@
     {
      "url": "https://ikhlasulov.github.io/predely/articles/73-nauka-i-religiya.html#p1-s6",
      "article": "Наука и религия",
-     "excerpt": "«Пятая модель есть асимметрия чтения и сообщения, в которой наука читает синтаксис творения изнутри системы, а Писание сообщает семантику основания извне системы.»"
+     "excerpt": "«Пятая модель есть иерархия чтения и сообщения, в которой наука читает синтаксис творения изнутри системы под руководством Писания, а Писание сообщает семантику основания извне системы и судит всякое чтение.»"
     },
     {
      "url": "https://ikhlasulov.github.io/predely/objections.html#list1-28-s1",
@@ -4669,12 +4685,12 @@
      "url": "https://ikhlasulov.github.io/predely/terms/sintaksis.html"
     },
     {
-     "title": "Асимметрия проверяемости",
-     "url": "https://ikhlasulov.github.io/predely/terms/asimmetriya-proveryaemosti.html"
+     "title": "Стрела времени",
+     "url": "https://ikhlasulov.github.io/predely/terms/strela-vremeni.html"
     },
     {
-     "title": "Вера",
-     "url": "https://ikhlasulov.github.io/predely/terms/vera.html"
+     "title": "Асимметрия проверяемости",
+     "url": "https://ikhlasulov.github.io/predely/terms/asimmetriya-proveryaemosti.html"
     }
    ],
    "occurrences": [
@@ -4719,8 +4735,8 @@
      "url": "https://ikhlasulov.github.io/predely/terms/istochnik.html"
     },
     {
-     "title": "Знамение",
-     "url": "https://ikhlasulov.github.io/predely/terms/znamenie.html"
+     "title": "Стрела времени",
+     "url": "https://ikhlasulov.github.io/predely/terms/strela-vremeni.html"
     }
    ],
    "occurrences": [
@@ -4791,20 +4807,12 @@
    "slug": "strela-vremeni",
    "url": "https://ikhlasulov.github.io/predely/terms/strela-vremeni.html",
    "md": "https://ikhlasulov.github.io/predely/terms/strela-vremeni.md",
-   "definition": "Стрелой времени называется направленность физических процессов, установленная вторым началом. Начальное состояние с экстремально низкой энтропией (оценка Пенроуза) требует внешнего установления, а растущий потолок этого состояния не объясняет, потому что вечная изолированная система при фиксированном потолке энтропии уже достигла бы равновесия.",
+   "definition": "Стрелой времени называется направленность физических процессов, установленная вторым началом. Начальное состояние с экстремально низкой энтропией (оценка Пенроуза) требует внешнего установления, а растущий потолок энтропии не объясняет, потому что вечная изолированная система при фиксированном потолке энтропии уже достигла бы равновесия.",
    "source": "https://ikhlasulov.github.io/predely/glossary.html#g-strela-vremeni",
    "related": [
     {
      "title": "Мера",
      "url": "https://ikhlasulov.github.io/predely/terms/mera.html"
-    },
-    {
-     "title": "Вера",
-     "url": "https://ikhlasulov.github.io/predely/terms/vera.html"
-    },
-    {
-     "title": "Имманентное и трансцендентное",
-     "url": "https://ikhlasulov.github.io/predely/terms/immanentnoe-i-transtsendentnoe.html"
     },
     {
      "title": "Источник",
@@ -4815,8 +4823,16 @@
      "url": "https://ikhlasulov.github.io/predely/terms/nastroyka.html"
     },
     {
-     "title": "Знамение",
-     "url": "https://ikhlasulov.github.io/predely/terms/znamenie.html"
+     "title": "Вера",
+     "url": "https://ikhlasulov.github.io/predely/terms/vera.html"
+    },
+    {
+     "title": "Имманентное и трансцендентное",
+     "url": "https://ikhlasulov.github.io/predely/terms/immanentnoe-i-transtsendentnoe.html"
+    },
+    {
+     "title": "Синтаксис",
+     "url": "https://ikhlasulov.github.io/predely/terms/sintaksis.html"
     }
    ],
    "occurrences": [
@@ -4824,6 +4840,11 @@
      "url": "https://ikhlasulov.github.io/predely/articles/01-metod-i-terminy.html#list1-13-s1",
      "article": "Метод и термины",
      "excerpt": "«Сложностью называется упорядоченность, которая не диктуется физикой и соответствует независимому шаблону (раздел о стреле времени).»"
+    },
+    {
+     "url": "https://ikhlasulov.github.io/predely/articles/15-ekonomiya-osnovaniya-tonkaya-nastroyka-i-prostota-istochnika.html#p21-s4",
+     "article": "Экономия основания, тонкая настройка и простота Источника",
+     "excerpt": "«Линия меры продолжается термодинамическим установлением раздела о стреле времени.»"
     },
     {
      "url": "https://ikhlasulov.github.io/predely/articles/17-mera-landshaft-i-tsena-multivselennoy.html#p1-s5",
@@ -4873,7 +4894,7 @@
     {
      "url": "https://ikhlasulov.github.io/predely/articles/42-atributy-boga.html#p5-s3",
      "article": "Атрибуты Бога",
-     "excerpt": "«Вечность есть вневременность устанавливающего, и творение есть вневременной акт (раздел о стреле времени).»"
+     "excerpt": "«Творение есть вневременной акт (раздел о стреле времени).»"
     },
     {
      "url": "https://ikhlasulov.github.io/predely/articles/61-eliminatsionnyy-analiz-mirovozzrencheskih-sistem.html#p2-s3",
@@ -5114,7 +5135,7 @@
    "slug": "triangulyatsiya",
    "url": "https://ikhlasulov.github.io/predely/terms/triangulyatsiya.html",
    "md": "https://ikhlasulov.github.io/predely/terms/triangulyatsiya.md",
-   "definition": "Триангуляцией называется установление причины схождением независимых линий: логической, термодинамической и сравнительной. Эти линии выведены из несводимых материалов, а именно из доказательства, измерения и определения. Схождение есть замыкание направлений, проверяемое построчно: линия, направленная мимо, размыкает многоугольник, и размыкание наблюдаемо и локализуемо.",
+   "definition": "Триангуляцией называется установление причины схождением независимых линий: логической, термодинамической и экономической. Эти линии выведены из несводимых материалов, а именно из доказательства, измерения и определения. Схождение есть замыкание направлений, проверяемое построчно: линия, направленная мимо, размыкает многоугольник, и размыкание наблюдаемо и локализуемо.",
    "source": "https://ikhlasulov.github.io/predely/glossary.html#g-triangulyatsiya",
    "related": [
     {
@@ -5124,10 +5145,6 @@
     {
      "title": "Вера",
      "url": "https://ikhlasulov.github.io/predely/terms/vera.html"
-    },
-    {
-     "title": "Имманентное и трансцендентное",
-     "url": "https://ikhlasulov.github.io/predely/terms/immanentnoe-i-transtsendentnoe.html"
     },
     {
      "title": "Источник",
@@ -5140,6 +5157,10 @@
     {
      "title": "Профиль Источника",
      "url": "https://ikhlasulov.github.io/predely/terms/profil-istochnika.html"
+    },
+    {
+     "title": "Синтаксис",
+     "url": "https://ikhlasulov.github.io/predely/terms/sintaksis.html"
     }
    ],
    "occurrences": [
@@ -5157,6 +5178,11 @@
      "url": "https://ikhlasulov.github.io/predely/articles/12-granitsy-bogoslovskogo-ispolzovaniya-teorem-o-nepolnote.html#p1-s5",
      "article": "Границы богословского использования теорем о неполноте",
      "excerpt": "«Творца, единство, волю и могущество устанавливает триангуляция, знамения показываются, а Коран сообщается и испытывается вызовом.»"
+    },
+    {
+     "url": "https://ikhlasulov.github.io/predely/articles/18-strela-vremeni-i-proishozhdenie-informatsii.html#p17-s7",
+     "article": "Стрела времени и происхождение информации",
+     "excerpt": "«Схождение линий и свойства, общие для указываемой ими причины, образуют раздел о триангуляции и профиле Источника.»"
     },
     {
      "url": "https://ikhlasulov.github.io/predely/articles/23-triangulyatsiya-i-profil-istochnika.html#p1-s5",
@@ -5186,7 +5212,7 @@
     {
      "url": "https://ikhlasulov.github.io/predely/articles/61-eliminatsionnyy-analiz-mirovozzrencheskih-sistem.html#p1-s1",
      "article": "Элиминационный анализ мировоззренческих систем",
-     "excerpt": "«Профиль Источника, установленный триангуляцией, и требование откровения, установленное предыдущим разделом, задают фильтр мировоззренческих систем, которые претендуют на изложение отношения Творца к творению.»"
+     "excerpt": "«Профиль Источника, установленный триангуляцией, и требование откровения, установленное разделом о внешнем откровении, задают фильтр мировоззренческих систем, которые претендуют на изложение отношения Творца к творению.»"
     },
     {
      "url": "https://ikhlasulov.github.io/predely/objections.html#list1-2-s2",
@@ -5325,9 +5351,9 @@
      "excerpt": "«Сподвижники, мучимые кощунственными мыслями, услышали в ответ: «Это и есть чистая вера» (Муслим, 132).»"
     },
     {
-     "url": "https://ikhlasulov.github.io/predely/articles/53-vneshnee-otkrovenie-i-koran-kak-transtsendentnaya-kommunikatsiya.html#p2-s5",
+     "url": "https://ikhlasulov.github.io/predely/articles/53-vneshnee-otkrovenie-i-koran-kak-transtsendentnaya-kommunikatsiya.html#p4-s10",
      "article": "Внешнее откровение и Коран как трансцендентная коммуникация",
-     "excerpt": "«Принятие откровения верою остаётся модусом, дедукцией не становясь.»"
+     "excerpt": "«Принятие откровения верою остаётся модусом, дедукцией не становясь (раздел о вере).»"
     },
     {
      "url": "https://ikhlasulov.github.io/predely/articles/55-koran-v-pozdneantichnom-kontekste-i-istoricheskiy-muhammad.html#p4-s5",
@@ -5411,7 +5437,7 @@
    "slug": "vychislimost",
    "url": "https://ikhlasulov.github.io/predely/terms/vychislimost.html",
    "md": "https://ikhlasulov.github.io/predely/terms/vychislimost.md",
-   "definition": "Вычислимостью называется выводимость функции исполнением машины Тьюринга. Пределы вычислимости образуют один ряд с теоремами о неполноте, и к ним относятся проблема остановки, теорема Райса, неразрешимость спектральной щели и пределы пар физических устройств вывода.",
+   "definition": "Вычислимостью называется выводимость функции исполнением машины Тьюринга. Пределы вычислимости образуют один ряд с теоремами о неполноте, и к ним относятся проблема остановки, теорема Райса, неразрешимость спектральной щели и пределы предсказания пар физических устройств вывода.",
    "source": "https://ikhlasulov.github.io/predely/glossary.html#g-vychislimost",
    "related": [
     {
@@ -5665,7 +5691,7 @@
     {
      "url": "https://ikhlasulov.github.io/predely/articles/76-itogovoe-polozhenie.html#q1",
      "article": "Итоговое положение",
-     "excerpt": "«Модус её принятия — вера (единственный логически возможный модус взаимодействия с гёделевски неполной системой) — опирается на знамения и Коран как внешнее откровение.»"
+     "excerpt": "«Всякая реальность, являющаяся достаточно сложной формальной системой (например, реальность, описываемая математической физикой), содержит границу, изнутри которой Ислам не доказуем и не опровержим: его истина трансцендентна системе, невыводима дедуктивно и не проверяется средствами самой реальности, но засвидетельствована знамениями, сообщением и открытым вызовом.»"
     },
     {
      "url": "https://ikhlasulov.github.io/predely/objections.html#list1-9-s2",

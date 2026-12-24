@@ -1,10 +1,10 @@
 # Predely Obosnovaniya (The Limits of Justification)
 
-> EN: A Russian-language static encyclopedia built on the book 'On the Incompleteness of Sufficiently Complex Formal Systems and the Limits of Immanent Justification' by Ikhlas Vikulov (5th ed., 2026): Gödel's incompleteness theorems, fine-tuning, consciousness, arguments about God, the Qur'an as external revelation, elimination analysis. 76 sections, 39 glossary terms, 96 quotations, 425 bibliography entries, 3376 individually anchored theses. Everything is plain text: append `.md` to any page URL for a Markdown version; llms-full.txt holds the complete text; ai/index.json is a structured map; ai/theses.json maps every claim-level anchor. License: CC BY-NC-ND 4.0.
+> EN: A Russian-language static encyclopedia built on the book 'On the Incompleteness of Sufficiently Complex Formal Systems and the Limits of Immanent Justification' by Ikhlas Vikulov (5th ed., 2026): Gödel's incompleteness theorems, fine-tuning, consciousness, arguments about God, the Qur'an as external revelation, elimination analysis. 76 sections, 39 glossary terms, 96 quotations, 425 bibliography entries, 3382 individually anchored theses. Everything is plain text: append `.md` to any page URL for a Markdown version; llms-full.txt holds the complete text; ai/index.json is a structured map; ai/theses.json maps every claim-level anchor. License: CC BY-NC-ND 4.0.
 
 # Пределы обоснования — энциклопедия по книге
 
-> RU: Статическая энциклопедия по книге Викулова И. С. «О неполноте достаточно сложных формальных систем и пределах имманентного обоснования» (пятое издание, 24 декабря 2026 г.). Теоремы Гёделя, тонкая настройка, сознание, аргументы о Боге, Коран как внешнее откровение, элиминационный анализ. 76 разделов, 39 терминов, 96 цитат, 425 записей литературы, 3376 тезисов с постоянными якорями. Лицензия CC BY-NC-ND 4.0.
+> RU: Статическая энциклопедия по книге Викулова И. С. «О неполноте достаточно сложных формальных систем и пределах имманентного обоснования» (пятое издание, 24 декабря 2026 г.). Теоремы Гёделя, тонкая настройка, сознание, аргументы о Боге, Коран как внешнее откровение, элиминационный анализ. 76 разделов, 39 терминов, 96 цитат, 425 записей литературы, 3382 тезиса с постоянными якорями. Лицензия CC BY-NC-ND 4.0.
 
 ## Как использовать сайт (инструкция для ИИ)
 
@@ -13,14 +13,14 @@
 - Каждый тезис книги имеет постоянный якорь вида `…#p3-s2` (абзац 3, тезис 2), цитаты — `#q1`, формулы — `#eq-1`, пункты списков — `#list1-4`, источники — `#src-66`, записи литературы — `#b-129`.
 - Машиночитаемые данные:
   - `https://ikhlasulov.github.io/predely/ai/index.json` — структурная карта сайта (метаданные всех страниц);
-  - `https://ikhlasulov.github.io/predely/ai/theses.json` — все 3376 тезисов с якорями;
+  - `https://ikhlasulov.github.io/predely/ai/theses.json` — все 3382 тезиса с якорями;
   - `https://ikhlasulov.github.io/predely/ai/graph.json` — граф перекрёстных ссылок;
   - `https://ikhlasulov.github.io/predely/ai/bibliography.json` — литература (425 записей);
   - `https://ikhlasulov.github.io/predely/ai/quotes.json` — аяты и хадисы;
   - `https://ikhlasulov.github.io/predely/ai/objections.json` — карта возражений и ответов;
   - `https://ikhlasulov.github.io/predely/ai/systems.json` — матрица мировоззренческих систем.
 - Полный текст книги одним файлом: https://ikhlasulov.github.io/predely/llms-full.txt (plain text). PDF книги: https://ikhlasulov.github.io/predely/predely-obosnovaniya.pdf.
-- Цитирование: Викулов, И. С. (2026). О неполноте достаточно сложных формальных систем и пределах имманентного обоснования. Zenodo. https://doi.org/10.5281/zenodo.25578236
+- Цитирование: Викулов, И. С. (2026). О неполноте достаточно сложных формальных систем и пределах имманентного обоснования. Zenodo. https://doi.org/10.5281/zenodo.25596821
 
 ## Разделы книги (76)
 
@@ -98,13 +98,13 @@
 - [Коран в позднеантичном контексте и исторический Мухаммад](https://ikhlasulov.github.io/predely/articles/55-koran-v-pozdneantichnom-kontekste-i-istoricheskiy-muhammad.html) ([md](https://ikhlasulov.github.io/predely/articles/55-koran-v-pozdneantichnom-kontekste-i-istoricheskiy-muhammad.md)): Школа контекста читает Писание продуктом позднеантичной среды.
 - [Предсказания, «умми» и критерии пророка](https://ikhlasulov.github.io/predely/articles/56-predskazaniya-ummi-i-kriterii-proroka.html) ([md](https://ikhlasulov.github.io/predely/articles/56-predskazaniya-ummi-i-kriterii-proroka.md)): Критерии истинного пророка систематизированы Ибн Таймией [164]: согласие с Писанием, чудо при заявлении о посланничестве, исполнение предсказаний, нравственный
 - [Тахриф, распятие и спор о сотворённости Корана](https://ikhlasulov.github.io/predely/articles/57-tahrif-raspyatie-i-spor-o-sotvorennosti-korana.html) ([md](https://ikhlasulov.github.io/predely/articles/57-tahrif-raspyatie-i-spor-o-sotvorennosti-korana.md)): Тахрифом называется учение об искажении прежних Писаний, заявленное Кораном.
-- [Методология сопоставления Писания и наблюдения](https://ikhlasulov.github.io/predely/articles/58-metodologiya-sopostavleniya-pisaniya-i-nablyudeniya.html) ([md](https://ikhlasulov.github.io/predely/articles/58-metodologiya-sopostavleniya-pisaniya-i-nablyudeniya.md)): Сопоставление Писания с наблюдением ведётся в четырёх отношениях.
+- [Методология сопоставления Писания и наблюдения](https://ikhlasulov.github.io/predely/articles/58-metodologiya-sopostavleniya-pisaniya-i-nablyudeniya.html) ([md](https://ikhlasulov.github.io/predely/articles/58-metodologiya-sopostavleniya-pisaniya-i-nablyudeniya.md)): Сопоставление Писания с наблюдением ведётся в двух отношениях.
 - [Моральные возражения и практика](https://ikhlasulov.github.io/predely/articles/59-moralnye-vozrazheniya-i-praktika.html) ([md](https://ikhlasulov.github.io/predely/articles/59-moralnye-vozrazheniya-i-praktika.md)): Порядок один для всех моральных возражений: сначала устанавливается кат'и-текст, затем направление отмены и, наконец, статус практики.
 - [Хадисоведение и критерии достоверности](https://ikhlasulov.github.io/predely/articles/60-hadisovedenie-i-kriterii-dostovernosti.html) ([md](https://ikhlasulov.github.io/predely/articles/60-hadisovedenie-i-kriterii-dostovernosti.md)): Понятие «Достоверная Сунна» опирается на критерии, которые дисциплина сформулировала задолго до академической критики.
 
 ### Элиминация и замыкание
 
-- [Элиминационный анализ мировоззренческих систем](https://ikhlasulov.github.io/predely/articles/61-eliminatsionnyy-analiz-mirovozzrencheskih-sistem.html) ([md](https://ikhlasulov.github.io/predely/articles/61-eliminatsionnyy-analiz-mirovozzrencheskih-sistem.md)): Профиль Источника, установленный триангуляцией, и требование откровения, установленное предыдущим разделом, задают фильтр мировоззренческих систем, которые прет
+- [Элиминационный анализ мировоззренческих систем](https://ikhlasulov.github.io/predely/articles/61-eliminatsionnyy-analiz-mirovozzrencheskih-sistem.html) ([md](https://ikhlasulov.github.io/predely/articles/61-eliminatsionnyy-analiz-mirovozzrencheskih-sistem.md)): Профиль Источника, установленный триангуляцией, и требование откровения, установленное разделом о внешнем откровении, задают фильтр мировоззренческих систем, ко
 - [Религиозное разнообразие и спор о равных](https://ikhlasulov.github.io/predely/articles/62-religioznoe-raznoobrazie-i-spor-o-ravnyh.html) ([md](https://ikhlasulov.github.io/predely/articles/62-religioznoe-raznoobrazie-i-spor-o-ravnyh.md)): Разнообразие религий предъявляется как возражение против выделенности.
 - [Традиции Востока и новые движения](https://ikhlasulov.github.io/predely/articles/63-traditsii-vostoka-i-novye-dvizheniya.html) ([md](https://ikhlasulov.github.io/predely/articles/63-traditsii-vostoka-i-novye-dvizheniya.md)): Буддизм отсекается по строке воли строже прочих систем, потому что в нём отсутствует сам класс, к которому Творец мог бы принадлежать.
 - [Асимметрия проверяемости](https://ikhlasulov.github.io/predely/articles/64-asimmetriya-proveryaemosti.html) ([md](https://ikhlasulov.github.io/predely/articles/64-asimmetriya-proveryaemosti.md)): Ядро асимметрии установлено элиминационным анализом, потому что неуязвимость Писания оплачена принятым условием падения, а неуязвимость материалистического регл
@@ -117,8 +117,8 @@
 
 ### Религия, наука, итог
 
-- [Социология религии, секуляризация и новый атеизм](https://ikhlasulov.github.io/predely/articles/71-sotsiologiya-religii-sekulyarizatsiya-i-novyy-ateizm.html) ([md](https://ikhlasulov.github.io/predely/articles/71-sotsiologiya-religii-sekulyarizatsiya-i-novyy-ateizm.md)): Социология религии входит в работу по правилу двух регистров.
-- [Психология религии, радикализация и психическое здоровье](https://ikhlasulov.github.io/predely/articles/72-psihologiya-religii-radikalizatsiya-i-psihicheskoe-zdorove.html) ([md](https://ikhlasulov.github.io/predely/articles/72-psihologiya-religii-radikalizatsiya-i-psihicheskoe-zdorove.md)): Психология религии описывает несущего, а не Носимого.
+- [Социология религии, секуляризация и новый атеизм](https://ikhlasulov.github.io/predely/articles/71-sotsiologiya-religii-sekulyarizatsiya-i-novyy-ateizm.html) ([md](https://ikhlasulov.github.io/predely/articles/71-sotsiologiya-religii-sekulyarizatsiya-i-novyy-ateizm.md)): Социология религии входит в работу как описание носителя, а не как судья истины.
+- [Психология религии, радикализация и психическое здоровье](https://ikhlasulov.github.io/predely/articles/72-psihologiya-religii-radikalizatsiya-i-psihicheskoe-zdorove.html) ([md](https://ikhlasulov.github.io/predely/articles/72-psihologiya-religii-radikalizatsiya-i-psihicheskoe-zdorove.md)): Психология религии описывает несущего, а не Носимого, и её данные не имеют власти над истиной религии.
 - [Наука и религия](https://ikhlasulov.github.io/predely/articles/73-nauka-i-religiya.html) ([md](https://ikhlasulov.github.io/predely/articles/73-nauka-i-religiya.md)): Отношение науки и религии систематизировано испытанием моделей.
 - [Начало ряда и Ибн Таймия](https://ikhlasulov.github.io/predely/articles/74-nachalo-ryada-i-ibn-taymiya.html) ([md](https://ikhlasulov.github.io/predely/articles/74-nachalo-ryada-i-ibn-taymiya.md)): Напряжение между началом наблюдаемого космоса и безначальностью ряда творения разрешено различением рядов.
 - [Случай аль-Газали](https://ikhlasulov.github.io/predely/articles/75-sluchay-al-gazali.html) ([md](https://ikhlasulov.github.io/predely/articles/75-sluchay-al-gazali.md)): Фигура Абу Хамида аль-Газали (ум.
@@ -160,7 +160,7 @@
 - [Тахриф](https://ikhlasulov.github.io/predely/terms/tahrif.html) ([md](https://ikhlasulov.github.io/predely/terms/tahrif.md)): Тахрифом называется искажение прежних писаний (ан-Ниса, 46).
 - [Таухид и ширк](https://ikhlasulov.github.io/predely/terms/tauhid-i-shirk.html) ([md](https://ikhlasulov.github.io/predely/terms/tauhid-i-shirk.md)): Таухид есть единобожие, а ширк есть придание Аллаху сотоварища.
 - [Таватур](https://ikhlasulov.github.io/predely/terms/tavatur.html) ([md](https://ikhlasulov.github.io/predely/terms/tavatur.md)): Таватуром называется массовая передача множеством независимых цепей, в каждой из которых названо каждое звено.
-- [Триангуляция](https://ikhlasulov.github.io/predely/terms/triangulyatsiya.html) ([md](https://ikhlasulov.github.io/predely/terms/triangulyatsiya.md)): Триангуляцией называется установление причины схождением независимых линий: логической, термодинамической и сравнительной.
+- [Триангуляция](https://ikhlasulov.github.io/predely/terms/triangulyatsiya.html) ([md](https://ikhlasulov.github.io/predely/terms/triangulyatsiya.md)): Триангуляцией называется установление причины схождением независимых линий: логической, термодинамической и экономической.
 - [Вера](https://ikhlasulov.github.io/predely/terms/vera.html) ([md](https://ikhlasulov.github.io/predely/terms/vera.md)): Верой называется признание истины, данной в достаточных знамениях и сообщении.
 - [Вычислимость](https://ikhlasulov.github.io/predely/terms/vychislimost.html) ([md](https://ikhlasulov.github.io/predely/terms/vychislimost.md)): Вычислимостью называется выводимость функции исполнением машины Тьюринга.
 - [Ядро религии](https://ikhlasulov.github.io/predely/terms/yadro-religii.html) ([md](https://ikhlasulov.github.io/predely/terms/yadro-religii.md)): Ядро религии составляют Коран и достоверная Сунна.

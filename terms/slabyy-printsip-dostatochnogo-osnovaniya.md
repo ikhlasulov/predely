@@ -15,5 +15,5 @@
 
 ## Связанные термины
 
-[Мера](https://ikhlasulov.github.io/predely/terms/mera.html), [Настройка](https://ikhlasulov.github.io/predely/terms/nastroyka.html), [Первичное основание](https://ikhlasulov.github.io/predely/terms/pervichnoe-osnovanie.html), [Синтаксис](https://ikhlasulov.github.io/predely/terms/sintaksis.html), [Асимметрия проверяемости](https://ikhlasulov.github.io/predely/terms/asimmetriya-proveryaemosti.html), [Вера](https://ikhlasulov.github.io/predely/terms/vera.html)
+[Мера](https://ikhlasulov.github.io/predely/terms/mera.html), [Настройка](https://ikhlasulov.github.io/predely/terms/nastroyka.html), [Первичное основание](https://ikhlasulov.github.io/predely/terms/pervichnoe-osnovanie.html), [Синтаксис](https://ikhlasulov.github.io/predely/terms/sintaksis.html), [Стрела времени](https://ikhlasulov.github.io/predely/terms/strela-vremeni.html), [Асимметрия проверяемости](https://ikhlasulov.github.io/predely/terms/asimmetriya-proveryaemosti.html)
 

@@ -25,5 +25,5 @@
 
 ## Связанные термины
 
-[Синтаксис](https://ikhlasulov.github.io/predely/terms/sintaksis.html), [Вера](https://ikhlasulov.github.io/predely/terms/vera.html), [Мера](https://ikhlasulov.github.io/predely/terms/mera.html), [Настройка](https://ikhlasulov.github.io/predely/terms/nastroyka.html), [Источник](https://ikhlasulov.github.io/predely/terms/istochnik.html), [Знамение](https://ikhlasulov.github.io/predely/terms/znamenie.html)
+[Синтаксис](https://ikhlasulov.github.io/predely/terms/sintaksis.html), [Вера](https://ikhlasulov.github.io/predely/terms/vera.html), [Мера](https://ikhlasulov.github.io/predely/terms/mera.html), [Настройка](https://ikhlasulov.github.io/predely/terms/nastroyka.html), [Источник](https://ikhlasulov.github.io/predely/terms/istochnik.html), [Стрела времени](https://ikhlasulov.github.io/predely/terms/strela-vremeni.html)
 

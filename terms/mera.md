@@ -47,5 +47,5 @@
 
 ## Связанные термины
 
-[Вера](https://ikhlasulov.github.io/predely/terms/vera.html), [Знамение](https://ikhlasulov.github.io/predely/terms/znamenie.html), [Синтаксис](https://ikhlasulov.github.io/predely/terms/sintaksis.html), [Имманентное и трансцендентное](https://ikhlasulov.github.io/predely/terms/immanentnoe-i-transtsendentnoe.html), [Стрела времени](https://ikhlasulov.github.io/predely/terms/strela-vremeni.html), [Настройка](https://ikhlasulov.github.io/predely/terms/nastroyka.html)
+[Вера](https://ikhlasulov.github.io/predely/terms/vera.html), [Знамение](https://ikhlasulov.github.io/predely/terms/znamenie.html), [Синтаксис](https://ikhlasulov.github.io/predely/terms/sintaksis.html), [Стрела времени](https://ikhlasulov.github.io/predely/terms/strela-vremeni.html), [Имманентное и трансцендентное](https://ikhlasulov.github.io/predely/terms/immanentnoe-i-transtsendentnoe.html), [Настройка](https://ikhlasulov.github.io/predely/terms/nastroyka.html)
 

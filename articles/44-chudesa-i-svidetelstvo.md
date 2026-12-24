@@ -32,7 +32,7 @@
 
 - [18] аль-Газали. аль-Мустасфа мин 'ильм аль-усуль [Выборнейшее из науки об основаниях]. Багдад, 1109 (араб. ориг.)
 - [55] Бенсон Г. и др. STEP // American Heart Journal. 2006. Т. 151, № 4. С. 934–942
-- [60] Берд Р. С. A Randomized Study of Intercessory Prayer // Southern Medical Journal. 1988. Т. 81, № 7. С. 826–829
+- [60] Берд Р. С. Positive Therapeutic Effects of Intercessory Prayer in a Coronary Care Unit Population // Southern Medical Journal. 1988. Т. 81, № 7. С. 826–829
 - [185] Кинер К. Miracles. Baker Academic, 2011
 - [422] Эрман Дж. Hume's Abject Failure. Oxford UP, 2000
 - [423] Юм Д. Исследование о человеческом познании // Юм Д. Сочинения: в 2 т. Т. 2. М.: Мысль, 1965. (Разделы IV–V: о недемонстративности причинных выводов и круге индукции.)
