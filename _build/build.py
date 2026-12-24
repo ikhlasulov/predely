@@ -656,7 +656,12 @@ def main() -> int:
     try:
         from PIL import Image
         im = Image.open(config.COVER_FILE).convert("RGB")
-        im.thumbnail((640, 960))
+        if im.height <= im.width:
+            raise ValueError(
+                "нужна полная вертикальная обложка книги, "
+                "а не только иллюстрация с обложки"
+            )
+        im.thumbnail((640, 960), Image.LANCZOS)
         im.save(img_dir / "cover.webp", "WEBP", quality=88)
     except Exception as exc:
         renderer.warnings.append(f"Не удалось подготовить обложку: {exc}")
@@ -727,7 +732,9 @@ def main() -> int:
 Сборщик читает `book.tex` из пути, заданного переменной окружения
 `PREDELY_SOURCE_FILE` (по умолчанию — `source/book.tex`), и перезаписывает
 `articles/`, `terms/`, `assets/` и основные страницы. Дополнительно можно
-задать `PREDELY_COVER_FILE`, `PREDELY_COVER_JSON` и `PREDELY_PDF_FILE`.
+задать `PREDELY_COVER_FILE` (полная вертикальная обложка книги, например
+страница 1 готового PDF, а не исходная иллюстрация `cover.png`),
+`PREDELY_COVER_JSON` и `PREDELY_PDF_FILE`.
 
 ## Что внутри
 

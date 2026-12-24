@@ -70,8 +70,9 @@ python3 -m _build.ai_export
 PREDELY_SOURCE_FILE=/path/to/book.tex python3 -m _build.build
 ```
 
-Также можно задать `PREDELY_COVER_FILE`, `PREDELY_COVER_JSON` и
-`PREDELY_PDF_FILE`.
+Также можно задать `PREDELY_COVER_FILE` (полная вертикальная обложка книги,
+например страница 1 готового PDF, а не исходная иллюстрация `cover.png`),
+`PREDELY_COVER_JSON` и `PREDELY_PDF_FILE`.
 
 Локальный просмотр:
 

@@ -24,7 +24,9 @@
 Сборщик читает `book.tex` из пути, заданного переменной окружения
 `PREDELY_SOURCE_FILE` (по умолчанию — `source/book.tex`), и перезаписывает
 `articles/`, `terms/`, `assets/` и основные страницы. Дополнительно можно
-задать `PREDELY_COVER_FILE`, `PREDELY_COVER_JSON` и `PREDELY_PDF_FILE`.
+задать `PREDELY_COVER_FILE` (полная вертикальная обложка книги, например
+страница 1 готового PDF, а не исходная иллюстрация `cover.png`),
+`PREDELY_COVER_JSON` и `PREDELY_PDF_FILE`.
 
 ## Что внутри
 

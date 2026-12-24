@@ -39,6 +39,8 @@ def _source_path(variable: str, default: Path) -> Path:
 
 
 SOURCE_FILE = _source_path("PREDELY_SOURCE_FILE", ROOT / "source" / "book.tex")
+# Полная вертикальная обложка книги (например, страница 1 готового PDF),
+# а не исходная иллюстрация cover.png из books/.
 COVER_FILE = _source_path("PREDELY_COVER_FILE", ROOT / "source" / "cover.png")
 COVER_JSON = _source_path("PREDELY_COVER_JSON", ROOT / "source" / "cover.json")
 PDF_FILE = _source_path(
