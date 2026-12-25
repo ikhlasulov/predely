@@ -100,7 +100,7 @@
 ### [Настройка](https://ikhlasulov.github.io/predely/terms/nastroyka.html)
 Настройкой называется узость диапазонов констант и начальных условий, допускающих существование наблюдателя. В исследовании она есть установленное различение, а не вероятность: мера на пространстве возможностей не задана, а узость наследуется всякой будущей теорией как данность.
 Источник: [Приложение Б. Словарь терминов](https://ikhlasulov.github.io/predely/glossary.html#g-nastroyka)
-[Все употребления: 50](https://ikhlasulov.github.io/predely/terms/nastroyka.html)
+[Все употребления: 49](https://ikhlasulov.github.io/predely/terms/nastroyka.html)
 ## П
 ### [Первичное основание](https://ikhlasulov.github.io/predely/terms/pervichnoe-osnovanie.html)
 Первичным основанием называется то, на чём останавливается обоснование. В порядке бытия это Бог, а в порядке обоснования — Писание, безусловность которого производна от Безусловного. Остановка не произвольна, потому что остановившееся вне систем несёт профиль и предъявляет проверяемое притязание, а объявление ряда безусловной данностью, то есть брутфактом, переименовывает подлежащее обоснованию и не даёт основания.
@@ -127,7 +127,7 @@
 ### [Семантика](https://ikhlasulov.github.io/predely/terms/semantika.html)
 Семантикой называется отношение записей к тому, о чём они говорят, то есть значения, смысл и истина в интерпретации.
 Источник: [Раздел 1. Метод и термины](https://ikhlasulov.github.io/predely/articles/01-metod-i-terminy.html#list1-3)
-[Все употребления: 26](https://ikhlasulov.github.io/predely/terms/semantika.html)
+[Все употребления: 27](https://ikhlasulov.github.io/predely/terms/semantika.html)
 ### [Синтаксис](https://ikhlasulov.github.io/predely/terms/sintaksis.html)
 Синтаксисом называется совокупность правил преобразования записей, определяющая, что из чего следует по форме, без отношения к содержанию.
 Источник: [Раздел 1. Метод и термины](https://ikhlasulov.github.io/predely/articles/01-metod-i-terminy.html#list1-2)

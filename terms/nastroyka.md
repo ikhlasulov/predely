@@ -22,7 +22,6 @@
 - https://ikhlasulov.github.io/predely/articles/26-konvergentsiya-i-kontingentnost-evolyutsii.html#p4-s4 — «Контингентность настройку не опровергает, потому что настройка относится к параметрам аппарата и не касается реализаций.»
 - https://ikhlasulov.github.io/predely/articles/27-kritika-razumnogo-zamysla.html#p4-s1 — «Отмежевание проводится по методу, и замысел в этой работе устанавливается профилем Источника и границами метода, то есть настройкой, энтропией и неполнотой, а пробелы в основание не входят.»
 - https://ikhlasulov.github.io/predely/articles/29-evolyutsiya-morali-i-religii.html#p2-s4 — «Реакция на справедливое обнаруживается прежде научения и документирует фитру, то есть врождённую настройку.»
-- https://ikhlasulov.github.io/predely/articles/33-iskusstvennyy-intellekt-i-vmenenie.html#p3-s6 — «RLHF есть инструмент встраивания человеческого эго в модель, настройка отвечать не по истине, а по удобству.»
 - https://ikhlasulov.github.io/predely/articles/34-neyroteologiya-i-kognitivnaya-nauka-religii.html#p1-s1 — «Когнитивная наука религии документирует настройку познающего, и гиперактивное обнаружение агентности (Бойер [69], Атран [39]) описывает механизм склонности, а именно детектор агентности, ложно срабатывающий на шум.»
 - https://ikhlasulov.github.io/predely/articles/35-epistemologiya-materializma.html#p2-s5 — «Отправные фиксации, а именно возрастание энтропии, тонкая настройка, математичность и неполнота, установлены дисциплинами, материализм признающими, и каждая ведёт к следствию логически обязательным шагом.»
 - https://ikhlasulov.github.io/predely/articles/36-immanentnaya-garmoniya-i-kosmicheskaya-religioznost-eynshteyna.html#p2-s4 — «Постулат не объясняет ни математичности, ни тонкой настройки, ни начала упорядочения, то есть материалов, установленных выше.»
@@ -35,5 +34,5 @@
 
 ## Связанные термины
 
-[Вера](https://ikhlasulov.github.io/predely/terms/vera.html), [Знамение](https://ikhlasulov.github.io/predely/terms/znamenie.html), [Источник](https://ikhlasulov.github.io/predely/terms/istochnik.html), [Мера](https://ikhlasulov.github.io/predely/terms/mera.html), [Синтаксис](https://ikhlasulov.github.io/predely/terms/sintaksis.html), [Стрела времени](https://ikhlasulov.github.io/predely/terms/strela-vremeni.html)
+[Вера](https://ikhlasulov.github.io/predely/terms/vera.html), [Знамение](https://ikhlasulov.github.io/predely/terms/znamenie.html), [Источник](https://ikhlasulov.github.io/predely/terms/istochnik.html), [Мера](https://ikhlasulov.github.io/predely/terms/mera.html), [Стрела времени](https://ikhlasulov.github.io/predely/terms/strela-vremeni.html), [Имманентное и трансцендентное](https://ikhlasulov.github.io/predely/terms/immanentnoe-i-transtsendentnoe.html)
 

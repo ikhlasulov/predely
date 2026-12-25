@@ -37,5 +37,5 @@
 
 ## Связанные термины
 
-[Вера](https://ikhlasulov.github.io/predely/terms/vera.html), [Имманентное и трансцендентное](https://ikhlasulov.github.io/predely/terms/immanentnoe-i-transtsendentnoe.html), [Мера](https://ikhlasulov.github.io/predely/terms/mera.html), [Настройка](https://ikhlasulov.github.io/predely/terms/nastroyka.html), [Синтаксис](https://ikhlasulov.github.io/predely/terms/sintaksis.html), [Фитра](https://ikhlasulov.github.io/predely/terms/fitra.html)
+[Вера](https://ikhlasulov.github.io/predely/terms/vera.html), [Имманентное и трансцендентное](https://ikhlasulov.github.io/predely/terms/immanentnoe-i-transtsendentnoe.html), [Мера](https://ikhlasulov.github.io/predely/terms/mera.html), [Синтаксис](https://ikhlasulov.github.io/predely/terms/sintaksis.html), [Фитра](https://ikhlasulov.github.io/predely/terms/fitra.html), [Настройка](https://ikhlasulov.github.io/predely/terms/nastroyka.html)
 

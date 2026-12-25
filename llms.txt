@@ -1,10 +1,10 @@
 # Predely Obosnovaniya (The Limits of Justification)
 
-> EN: A Russian-language static encyclopedia built on the book 'On the Incompleteness of Sufficiently Complex Formal Systems and the Limits of Immanent Justification' by Ikhlas Vikulov (5th ed., 2026): Gödel's incompleteness theorems, fine-tuning, consciousness, arguments about God, the Qur'an as external revelation, elimination analysis. 76 sections, 39 glossary terms, 96 quotations, 425 bibliography entries, 3382 individually anchored theses. Everything is plain text: append `.md` to any page URL for a Markdown version; llms-full.txt holds the complete text; ai/index.json is a structured map; ai/theses.json maps every claim-level anchor. License: CC BY-NC-ND 4.0.
+> EN: A Russian-language static encyclopedia built on the book 'On the Incompleteness of Sufficiently Complex Formal Systems and the Limits of Immanent Justification' by Ikhlas Vikulov (5th ed., 2026): Gödel's incompleteness theorems, fine-tuning, consciousness, arguments about God, the Qur'an as external revelation, elimination analysis. 76 sections, 39 glossary terms, 96 quotations, 425 bibliography entries, 3384 individually anchored theses. Everything is plain text: append `.md` to any page URL for a Markdown version; llms-full.txt holds the complete text; ai/index.json is a structured map; ai/theses.json maps every claim-level anchor. License: CC BY-NC-ND 4.0.
 
 # Пределы обоснования — энциклопедия по книге
 
-> RU: Статическая энциклопедия по книге Викулова И. С. «О неполноте достаточно сложных формальных систем и пределах имманентного обоснования» (пятое издание, 24 декабря 2026 г.). Теоремы Гёделя, тонкая настройка, сознание, аргументы о Боге, Коран как внешнее откровение, элиминационный анализ. 76 разделов, 39 терминов, 96 цитат, 425 записей литературы, 3382 тезиса с постоянными якорями. Лицензия CC BY-NC-ND 4.0.
+> RU: Статическая энциклопедия по книге Викулова И. С. «О неполноте достаточно сложных формальных систем и пределах имманентного обоснования» (пятое издание, 24 декабря 2026 г.). Теоремы Гёделя, тонкая настройка, сознание, аргументы о Боге, Коран как внешнее откровение, элиминационный анализ. 76 разделов, 39 терминов, 96 цитат, 425 записей литературы, 3384 тезиса с постоянными якорями. Лицензия CC BY-NC-ND 4.0.
 
 ## Как использовать сайт (инструкция для ИИ)
 
@@ -13,7 +13,7 @@
 - Каждый тезис книги имеет постоянный якорь вида `…#p3-s2` (абзац 3, тезис 2), цитаты — `#q1`, формулы — `#eq-1`, пункты списков — `#list1-4`, источники — `#src-66`, записи литературы — `#b-129`.
 - Машиночитаемые данные:
   - `https://ikhlasulov.github.io/predely/ai/index.json` — структурная карта сайта (метаданные всех страниц);
-  - `https://ikhlasulov.github.io/predely/ai/theses.json` — все 3382 тезиса с якорями;
+  - `https://ikhlasulov.github.io/predely/ai/theses.json` — все 3384 тезиса с якорями;
   - `https://ikhlasulov.github.io/predely/ai/graph.json` — граф перекрёстных ссылок;
   - `https://ikhlasulov.github.io/predely/ai/bibliography.json` — литература (425 записей);
   - `https://ikhlasulov.github.io/predely/ai/quotes.json` — аяты и хадисы;

@@ -12,12 +12,12 @@
   "doi": "https://doi.org/10.5281/zenodo.25596821",
   "site_url": "https://ikhlasulov.github.io/predely/",
   "pdf_url": "https://ikhlasulov.github.io/predely/predely-obosnovaniya.pdf",
-  "generated": "24.12.2026",
+  "generated": "25.12.2026",
   "counts": {
    "articles": 76,
    "terms": 39,
    "pages": 13,
-   "theses": 3382,
+   "theses": 3384,
    "quotes": 96,
    "bibliography": 425
   },
@@ -229,7 +229,7 @@
     "Философия математики",
     "Эпистемология"
    ],
-   "volume": "692 слов",
+   "volume": "693 слов",
    "theses": 68,
    "quotes": "0",
    "sources": "1",
@@ -323,7 +323,7 @@
     "Математика",
     "Философия математики"
    ],
-   "volume": "317 слов",
+   "volume": "316 слов",
    "theses": 30,
    "quotes": "0",
    "sources": "10",
@@ -420,7 +420,7 @@
     "Математика",
     "Энтропия и информация"
    ],
-   "volume": "445 слов",
+   "volume": "450 слов",
    "theses": 38,
    "quotes": "0",
    "sources": "6",
@@ -475,7 +475,7 @@
     "Богословие",
     "Аргументы о Боге"
    ],
-   "volume": "1 469 слов",
+   "volume": "1 467 слов",
    "theses": 94,
    "quotes": "3",
    "sources": "3",
@@ -511,7 +511,7 @@
     "Логика",
     "Богословие"
    ],
-   "volume": "563 слов",
+   "volume": "567 слов",
    "theses": 36,
    "quotes": "0",
    "sources": "8",
@@ -546,7 +546,7 @@
     "Философия математики",
     "Математика"
    ],
-   "volume": "356 слов",
+   "volume": "358 слов",
    "theses": 22,
    "quotes": "0",
    "sources": "7",
@@ -576,8 +576,8 @@
     "Эпистемология",
     "Аргументы о Боге"
    ],
-   "volume": "730 слов",
-   "theses": 38,
+   "volume": "731 слов",
+   "theses": 39,
    "quotes": "3",
    "sources": "4",
    "summary": "Раздел 14. Знамения и категориальная ошибка механического доказательства. Имманентное исследование системы выявляет знамения, то есть эмпирически фиксируемые феномены, указывающие на разумную причину, лежащую вне системы. Теоремы, иде",
@@ -753,7 +753,7 @@
     "Космология",
     "Физика"
    ],
-   "volume": "586 слов",
+   "volume": "587 слов",
    "theses": 35,
    "quotes": "0",
    "sources": "13",
@@ -783,7 +783,7 @@
     "Космология",
     "Физика"
    ],
-   "volume": "466 слов",
+   "volume": "463 слов",
    "theses": 27,
    "quotes": "1",
    "sources": "10",
@@ -866,7 +866,7 @@
     "Аргументы о Боге",
     "Метод"
    ],
-   "volume": "1 119 слов",
+   "volume": "1 120 слов",
    "theses": 67,
    "quotes": "1",
    "sources": "3",
@@ -941,7 +941,7 @@
     "Происхождение жизни",
     "Энтропия и информация"
    ],
-   "volume": "518 слов",
+   "volume": "519 слов",
    "theses": 32,
    "quotes": "0",
    "sources": "13",
@@ -992,7 +992,7 @@
     "Эволюция",
     "Богословие"
    ],
-   "volume": "363 слов",
+   "volume": "366 слов",
    "theses": 22,
    "quotes": "0",
    "sources": "8",
@@ -1017,7 +1017,7 @@
     "Эволюция",
     "Богословие"
    ],
-   "volume": "829 слов",
+   "volume": "828 слов",
    "theses": 40,
    "quotes": "4",
    "sources": "1",
@@ -1100,7 +1100,7 @@
     "Сознание",
     "Богословие"
    ],
-   "volume": "501 слов",
+   "volume": "502 слов",
    "theses": 30,
    "quotes": "0",
    "sources": "8",
@@ -1156,7 +1156,7 @@
     "Свобода воли",
     "Богословие"
    ],
-   "volume": "731 слов",
+   "volume": "729 слов",
    "theses": 31,
    "quotes": "2",
    "sources": "5",
@@ -1169,7 +1169,6 @@
    "terms": [
     "https://ikhlasulov.github.io/predely/terms/vera.html",
     "https://ikhlasulov.github.io/predely/terms/znamenie.html",
-    "https://ikhlasulov.github.io/predely/terms/nastroyka.html",
     "https://ikhlasulov.github.io/predely/terms/sintaksis.html",
     "https://ikhlasulov.github.io/predely/terms/fitra.html"
    ],
@@ -1421,7 +1420,7 @@
     "Богословие",
     "Аргументы о Боге"
    ],
-   "volume": "1 160 слов",
+   "volume": "1 162 слов",
    "theses": 68,
    "quotes": "4",
    "sources": "2",
@@ -1543,7 +1542,7 @@
     "Богословие",
     "Аргументы о Боге"
    ],
-   "volume": "430 слов",
+   "volume": "432 слов",
    "theses": 26,
    "quotes": "0",
    "sources": "4",
@@ -1577,7 +1576,7 @@
     "Богословие",
     "Аргументы о Боге"
    ],
-   "volume": "536 слов",
+   "volume": "543 слов",
    "theses": 30,
    "quotes": "2",
    "sources": "9",
@@ -1636,7 +1635,7 @@
     "Свобода воли",
     "Богословие"
    ],
-   "volume": "635 слов",
+   "volume": "633 слов",
    "theses": 29,
    "quotes": "2",
    "sources": "2",
@@ -1786,7 +1785,7 @@
     "Коран",
     "Богословие"
    ],
-   "volume": "822 слов",
+   "volume": "823 слов",
    "theses": 60,
    "quotes": "3",
    "sources": "0",
@@ -1844,7 +1843,7 @@
     "Коран",
     "Текстология"
    ],
-   "volume": "480 слов",
+   "volume": "485 слов",
    "theses": 40,
    "quotes": "0",
    "sources": "6",
@@ -1874,7 +1873,7 @@
     "Текстология",
     "Богословие"
    ],
-   "volume": "642 слов",
+   "volume": "644 слов",
    "theses": 45,
    "quotes": "2",
    "sources": "4",
@@ -1903,7 +1902,7 @@
     "Текстология",
     "Богословие"
    ],
-   "volume": "666 слов",
+   "volume": "670 слов",
    "theses": 38,
    "quotes": "1",
    "sources": "6",
@@ -2010,7 +2009,7 @@
     "Богословие",
     "Религиоведение"
    ],
-   "volume": "3 459 слов",
+   "volume": "3 455 слов",
    "theses": 204,
    "quotes": "6",
    "sources": "7",
@@ -2092,7 +2091,7 @@
     "Религиоведение",
     "Богословие"
    ],
-   "volume": "546 слов",
+   "volume": "547 слов",
    "theses": 31,
    "quotes": "0",
    "sources": "12",
@@ -2223,7 +2222,7 @@
     "Религиоведение",
     "Богословие"
    ],
-   "volume": "1 471 слов",
+   "volume": "1 472 слов",
    "theses": 60,
    "quotes": "3",
    "sources": "2",
@@ -2259,7 +2258,7 @@
     "Психология религии"
    ],
    "volume": "1 427 слов",
-   "theses": 75,
+   "theses": 76,
    "quotes": "5",
    "sources": "2",
    "summary": "Раздел 68. Модель манипулятивного контроля. Изъятие аманата у его носителя есть угроза, названная в предыдущем разделе. Она совершается повторяющейся структурой, наблюдаемой в разных институциональных кон",
@@ -2315,7 +2314,7 @@
     "Психология религии",
     "Богословие"
    ],
-   "volume": "1 201 слов",
+   "volume": "1 203 слов",
    "theses": 47,
    "quotes": "9",
    "sources": "2",
@@ -3920,12 +3919,12 @@
      "url": "https://ikhlasulov.github.io/predely/terms/mera.html"
     },
     {
-     "title": "Синтаксис",
-     "url": "https://ikhlasulov.github.io/predely/terms/sintaksis.html"
-    },
-    {
      "title": "Стрела времени",
      "url": "https://ikhlasulov.github.io/predely/terms/strela-vremeni.html"
+    },
+    {
+     "title": "Имманентное и трансцендентное",
+     "url": "https://ikhlasulov.github.io/predely/terms/immanentnoe-i-transtsendentnoe.html"
     }
    ],
    "occurrences": [
@@ -3988,11 +3987,6 @@
      "url": "https://ikhlasulov.github.io/predely/articles/29-evolyutsiya-morali-i-religii.html#p2-s4",
      "article": "Эволюция морали и религии",
      "excerpt": "«Реакция на справедливое обнаруживается прежде научения и документирует фитру, то есть врождённую настройку.»"
-    },
-    {
-     "url": "https://ikhlasulov.github.io/predely/articles/33-iskusstvennyy-intellekt-i-vmenenie.html#p3-s6",
-     "article": "Искусственный интеллект и вменение",
-     "excerpt": "«RLHF есть инструмент встраивания человеческого эго в модель, настройка отвечать не по истине, а по удобству.»"
     },
     {
      "url": "https://ikhlasulov.github.io/predely/articles/34-neyroteologiya-i-kognitivnaya-nauka-religii.html#p1-s1",
@@ -4339,16 +4333,16 @@
      "url": "https://ikhlasulov.github.io/predely/terms/mera.html"
     },
     {
-     "title": "Настройка",
-     "url": "https://ikhlasulov.github.io/predely/terms/nastroyka.html"
-    },
-    {
      "title": "Вера",
      "url": "https://ikhlasulov.github.io/predely/terms/vera.html"
     },
     {
      "title": "Знамение",
      "url": "https://ikhlasulov.github.io/predely/terms/znamenie.html"
+    },
+    {
+     "title": "Настройка",
+     "url": "https://ikhlasulov.github.io/predely/terms/nastroyka.html"
     },
     {
      "title": "Сложность",
@@ -5363,7 +5357,7 @@
     {
      "url": "https://ikhlasulov.github.io/predely/articles/57-tahrif-raspyatie-i-spor-o-sotvorennosti-korana.html#p6-s2",
      "article": "Тахриф, распятие и спор о сотворённости Корана",
-     "excerpt": "«Испытание началось с диагноза, по которому имам объявлялся заблуждающимся в основе веры, а за диагнозом шли фильтр лояльности, монополия толкования и атрофия чтения.»"
+     "excerpt": "«Испытание началось с признания имама заблуждающимся в основах веры, а затем последовали проверка лояльности, ограничение толкования и утрата навыка самостоятельного чтения.»"
     },
     {
      "url": "https://ikhlasulov.github.io/predely/articles/59-moralnye-vozrazheniya-i-praktika.html#p5-s1",
@@ -5565,16 +5559,16 @@
      "url": "https://ikhlasulov.github.io/predely/terms/mera.html"
     },
     {
-     "title": "Настройка",
-     "url": "https://ikhlasulov.github.io/predely/terms/nastroyka.html"
-    },
-    {
      "title": "Синтаксис",
      "url": "https://ikhlasulov.github.io/predely/terms/sintaksis.html"
     },
     {
      "title": "Фитра",
      "url": "https://ikhlasulov.github.io/predely/terms/fitra.html"
+    },
+    {
+     "title": "Настройка",
+     "url": "https://ikhlasulov.github.io/predely/terms/nastroyka.html"
     }
    ],
    "occurrences": [

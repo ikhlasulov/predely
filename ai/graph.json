@@ -1,5 +1,5 @@
 {
- "generated": "24.12.2026",
+ "generated": "25.12.2026",
  "nodes": [
   {
    "id": "https://ikhlasulov.github.io/predely/terms/akl.html",
@@ -1781,11 +1781,6 @@
   {
    "from": "https://ikhlasulov.github.io/predely/articles/33-iskusstvennyy-intellekt-i-vmenenie.html",
    "to": "https://ikhlasulov.github.io/predely/terms/znamenie.html",
-   "kind": "term"
-  },
-  {
-   "from": "https://ikhlasulov.github.io/predely/articles/33-iskusstvennyy-intellekt-i-vmenenie.html",
-   "to": "https://ikhlasulov.github.io/predely/terms/nastroyka.html",
    "kind": "term"
   },
   {
@@ -3820,12 +3815,12 @@
   },
   {
    "from": "https://ikhlasulov.github.io/predely/terms/nastroyka.html",
-   "to": "https://ikhlasulov.github.io/predely/terms/sintaksis.html",
+   "to": "https://ikhlasulov.github.io/predely/terms/strela-vremeni.html",
    "kind": "related"
   },
   {
    "from": "https://ikhlasulov.github.io/predely/terms/nastroyka.html",
-   "to": "https://ikhlasulov.github.io/predely/terms/strela-vremeni.html",
+   "to": "https://ikhlasulov.github.io/predely/terms/immanentnoe-i-transtsendentnoe.html",
    "kind": "related"
   },
   {
@@ -3950,17 +3945,17 @@
   },
   {
    "from": "https://ikhlasulov.github.io/predely/terms/semantika.html",
-   "to": "https://ikhlasulov.github.io/predely/terms/nastroyka.html",
-   "kind": "related"
-  },
-  {
-   "from": "https://ikhlasulov.github.io/predely/terms/semantika.html",
    "to": "https://ikhlasulov.github.io/predely/terms/vera.html",
    "kind": "related"
   },
   {
    "from": "https://ikhlasulov.github.io/predely/terms/semantika.html",
    "to": "https://ikhlasulov.github.io/predely/terms/znamenie.html",
+   "kind": "related"
+  },
+  {
+   "from": "https://ikhlasulov.github.io/predely/terms/semantika.html",
+   "to": "https://ikhlasulov.github.io/predely/terms/nastroyka.html",
    "kind": "related"
   },
   {
@@ -4360,17 +4355,17 @@
   },
   {
    "from": "https://ikhlasulov.github.io/predely/terms/znamenie.html",
-   "to": "https://ikhlasulov.github.io/predely/terms/nastroyka.html",
-   "kind": "related"
-  },
-  {
-   "from": "https://ikhlasulov.github.io/predely/terms/znamenie.html",
    "to": "https://ikhlasulov.github.io/predely/terms/sintaksis.html",
    "kind": "related"
   },
   {
    "from": "https://ikhlasulov.github.io/predely/terms/znamenie.html",
    "to": "https://ikhlasulov.github.io/predely/terms/fitra.html",
+   "kind": "related"
+  },
+  {
+   "from": "https://ikhlasulov.github.io/predely/terms/znamenie.html",
+   "to": "https://ikhlasulov.github.io/predely/terms/nastroyka.html",
    "kind": "related"
   }
  ],

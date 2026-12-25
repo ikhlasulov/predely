@@ -30,5 +30,5 @@
 
 ## Связанные термины
 
-[Синтаксис](https://ikhlasulov.github.io/predely/terms/sintaksis.html), [Мера](https://ikhlasulov.github.io/predely/terms/mera.html), [Настройка](https://ikhlasulov.github.io/predely/terms/nastroyka.html), [Вера](https://ikhlasulov.github.io/predely/terms/vera.html), [Знамение](https://ikhlasulov.github.io/predely/terms/znamenie.html), [Сложность](https://ikhlasulov.github.io/predely/terms/slozhnost.html)
+[Синтаксис](https://ikhlasulov.github.io/predely/terms/sintaksis.html), [Мера](https://ikhlasulov.github.io/predely/terms/mera.html), [Вера](https://ikhlasulov.github.io/predely/terms/vera.html), [Знамение](https://ikhlasulov.github.io/predely/terms/znamenie.html), [Настройка](https://ikhlasulov.github.io/predely/terms/nastroyka.html), [Сложность](https://ikhlasulov.github.io/predely/terms/slozhnost.html)
 
