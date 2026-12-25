@@ -561,11 +561,12 @@ def parse_term(path: Path) -> dict:
 
 def parse_page(path: Path) -> dict:
     h = path.read_text(encoding="utf-8")
+    has_md = path.name not in ("search.html", "404.html")
     return {
         "kind": "page",
         "title": page_title(h),
         "url": abs_url(path.name),
-        "md": abs_url(path.name.replace(".html", ".md")),
+        "md": abs_url(path.name.replace(".html", ".md")) if has_md else "",
         "path": path,
         "summary": meta_description(h),
         "main_html": extract_main(h),
@@ -1084,7 +1085,7 @@ def write_ai_json(ctx: dict, generated: str) -> None:
             {
                 "title": p["title"],
                 "url": p["url"],
-                "md": p["md"],
+                **({"md": p["md"]} if p["md"] else {}),
                 "description": p["summary"],
             }
             for p in pages
@@ -1289,9 +1290,12 @@ def _seo_head_block(ctx_page: dict, ctx_map: dict) -> str:
         f'<meta name="twitter:title" content="{title}">',
         f'<meta name="twitter:description" content="{desc}">',
         f'<meta name="twitter:image" content="{abs_url("assets/img/cover.webp")}">',
-        f'<link rel="alternate" type="text/markdown" href="{md}" title="Markdown-версия для ИИ-агентов">',
-        '<script type="application/ld+json">' + _jsonld_for(ctx_page, ctx_map) + "</script>",
     ]
+    if md:
+        tags.append(
+            f'<link rel="alternate" type="text/markdown" href="{md}" title="Markdown-версия для ИИ-агентов">'
+        )
+    tags.append('<script type="application/ld+json">' + _jsonld_for(ctx_page, ctx_map) + "</script>")
     return ("<!-- ai-seo begin -->\n" + "\n".join(tags) + "\n<!-- ai-seo end -->")
 
 

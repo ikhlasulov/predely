@@ -5711,7 +5711,6 @@
   {
    "title": "Поиск",
    "url": "https://ikhlasulov.github.io/predely/search.html",
-   "md": "https://ikhlasulov.github.io/predely/search.md",
    "description": "Поиск по энциклопедии «Пределы обоснования»."
   },
   {
@@ -5771,7 +5770,6 @@
   {
    "title": "Страница не найдена",
    "url": "https://ikhlasulov.github.io/predely/404.html",
-   "md": "https://ikhlasulov.github.io/predely/404.md",
    "description": "Статическая энциклопедия по книге «Пределы обоснования»: теоремы Гёделя, онтологическое доказательство, Коран как внешнее откровение. Полный текст, поиск по отдельным тезисам, словарь, указатели и литература."
   }
  ]
