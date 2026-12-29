@@ -738,6 +738,8 @@ def write_robots() -> None:
 def write_sitemap(ctx: dict, lastmod: str) -> None:
     urls: list[str] = []
     for p in ctx["pages"]:
+        if p["path"].name in ("search.html", "404.html"):
+            continue  # noindex-страницы в карту сайта не включаем
         urls.append(p["url"])
     for a in ctx["articles"]:
         urls.append(a["url"])
