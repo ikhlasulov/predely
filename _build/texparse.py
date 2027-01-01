@@ -234,7 +234,7 @@ def math_to_text(tex: str) -> str:
         r"\bigl": "", r"\bigr": "", r"\left": "", r"\right": "",
         r"\,": " ", r"\;": " ", r"\!": "", r"\ ": " ",
     }
-    for a, b in replacements.items():
+    for a, b in sorted(replacements.items(), key=lambda kv: -len(kv[0])):
         s = s.replace(a, b)
     s = re.sub(r"\\bar\s+([A-Za-zА-Яа-я])", r"\1", s)
     s = re.sub(r"\\([A-Za-z]+)", r"\1", s)
